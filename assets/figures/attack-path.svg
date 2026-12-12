@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+  <title id="title">Attack path across trust boundaries</title>
+  <desc id="desc">A browser reaches an API, a service and a database. An authorization gap allows a cross-tenant request and data exfiltration.</desc>
+  <defs>
+    <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#151511"/></marker>
+    <marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#7D1F2D"/></marker>
+  </defs>
+  <style>
+    .t{font-family:Menlo,Consolas,monospace;font-size:11px;fill:#151511}
+    .s{font-family:Menlo,Consolas,monospace;font-size:8.5px;fill:#6F7167}
+    .f{font-family:Menlo,Consolas,monospace;font-size:9px;letter-spacing:.08em;fill:#6F7167}
+    .r{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#7D1F2D}
+    .g{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#2C5F63}
+    .n{fill:#F7F5EF;stroke:#151511;stroke-width:1.2}
+    .c{fill:#F7F5EF;stroke:#2C5F63;stroke-width:1.2}
+    .l{stroke:#151511;stroke-width:1.1;fill:none}
+    .rd{stroke:#7D1F2D;stroke-width:1.6;fill:none;stroke-dasharray:5 4}
+    .bd{fill:none;stroke:#96610F;stroke-width:1;stroke-dasharray:3 4}
+  </style>
+
+  <rect x="24" y="22" width="6" height="6" fill="#7D1F2D"/>
+  <text x="38" y="30" class="f">FIG. 01 — ATTACK PATH</text>
+
+  <rect x="272" y="54" width="400" height="176" class="bd"/>
+  <text x="280" y="48" class="f">TRUST BOUNDARY</text>
+
+  <rect x="24" y="150" width="96" height="48" class="n"/>
+  <text x="72" y="171" text-anchor="middle" class="t">Browser</text>
+  <text x="72" y="187" text-anchor="middle" class="s">user session</text>
+
+  <rect x="160" y="150" width="88" height="48" class="n"/>
+  <text x="204" y="171" text-anchor="middle" class="t">WAF</text>
+  <text x="204" y="187" text-anchor="middle" class="s">edge control</text>
+
+  <rect x="288" y="150" width="88" height="48" class="n"/>
+  <text x="332" y="171" text-anchor="middle" class="t">API</text>
+  <text x="332" y="187" text-anchor="middle" class="s">authz + logic</text>
+
+  <rect x="416" y="150" width="96" height="48" class="n"/>
+  <text x="464" y="171" text-anchor="middle" class="t">Service</text>
+  <text x="464" y="187" text-anchor="middle" class="s">business rules</text>
+
+  <rect x="552" y="150" width="96" height="48" class="n"/>
+  <text x="600" y="171" text-anchor="middle" class="t">Database</text>
+  <text x="600" y="187" text-anchor="middle" class="s">tenant records</text>
+
+  <rect x="288" y="70" width="88" height="44" class="c"/>
+  <text x="332" y="91" text-anchor="middle" class="t">Auth</text>
+  <text x="332" y="106" text-anchor="middle" class="s">policy</text>
+
+  <line x1="120" y1="174" x2="154" y2="174" class="l" marker-end="url(#a)"/>
+  <line x1="248" y1="174" x2="282" y2="174" class="l" marker-end="url(#a)"/>
+  <line x1="376" y1="174" x2="410" y2="174" class="l" marker-end="url(#a)"/>
+  <line x1="512" y1="174" x2="546" y2="174" class="l" marker-end="url(#a)"/>
+  <line x1="332" y1="114" x2="332" y2="144" class="l" marker-end="url(#a)"/>
+
+  <text x="324" y="138" font-family="Menlo,Consolas,monospace" font-size="15" fill="#7D1F2D">×</text>
+  <text x="346" y="136" class="r">authz gap</text>
+
+  <path d="M72 198 C72 318 600 318 600 198" class="rd" marker-end="url(#ar)"/>
+  <text x="86" y="250" class="r">1  enumerate</text>
+  <text x="336" y="306" text-anchor="middle" class="r">2  cross-tenant read</text>
+  <text x="608" y="250" class="r">3  exfiltrate</text>
+  <text x="336" y="340" text-anchor="middle" class="r">object-level access not enforced</text>
+
+  <rect x="24" y="382" width="8" height="8" class="n"/>
+  <text x="38" y="390" class="f">COMPONENT</text>
+  <line x1="150" y1="386" x2="180" y2="386" class="rd"/>
+  <text x="188" y="390" class="f">VALIDATED PATH</text>
+  <rect x="322" y="382" width="8" height="8" class="c"/>
+  <text x="336" y="390" class="f">CONTROL</text>
+  <text x="440" y="390" class="s">Manual validation; not a scanner output.</text>
+</svg>

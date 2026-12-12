@@ -1,8 +1,28 @@
+var NAV_ITEMS = [
+  ["services.html", "Services", "Servicios"],
+  ["work.html", "Work", "Trabajo"],
+  ["about.html", "About", "Nosotros"],
+  ["talks.html", "Talks", "Charlas"],
+  ["contact.html", "Contact", "Contacto"]
+];
+
+function applyLangDetails(lang) {
+  document.querySelectorAll("[data-ph-en]").forEach(function (el) {
+    el.placeholder = lang === "es" ? el.getAttribute("data-ph-es") : el.getAttribute("data-ph-en");
+  });
+  document.querySelectorAll("option[data-en]").forEach(function (el) {
+    el.textContent = lang === "es" ? el.getAttribute("data-es") : el.getAttribute("data-en");
+  });
+}
+
 function setLang(lang) {
   document.body.className = "lang-" + lang;
   document.documentElement.lang = lang;
-  document.getElementById("btn-en").className = lang === "en" ? "active" : "";
-  document.getElementById("btn-es").className = lang === "es" ? "active" : "";
+  var btnEn = document.getElementById("btn-en");
+  var btnEs = document.getElementById("btn-es");
+  if (btnEn) btnEn.className = lang === "en" ? "active" : "";
+  if (btnEs) btnEs.className = lang === "es" ? "active" : "";
+  applyLangDetails(lang);
   try { localStorage.setItem("deauty-lang", lang); } catch (e) {}
 }
 
@@ -13,40 +33,32 @@ function setLang(lang) {
   } catch (e) {}
 })();
 
-const navToggle = document.getElementById("nav-toggle");
-const navLinks = document.querySelector(".nav-links");
+var navToggle = document.getElementById("nav-toggle");
+var navLinks = document.querySelector(".nav-links");
 if (navToggle && navLinks) {
-  const navItems = [
-    ["practice.html", "Practice", "Práctica"],
-    ["critical.html", "Critical Systems", "Sistemas Críticos"],
-    ["cloud.html", "Cloud", "Cloud"],
-    ["research.html", "Research", "Research"],
-    ["about.html", "About", "Nosotros"],
-    ["clients.html", "Clients", "Clientes"],
-    ["security.html", "Security", "Seguridad"],
-    ["media.html", "Media", "Medios"]
-  ];
-  navLinks.innerHTML = navItems.map(([href, en, es]) =>
-    `<li><a href="${href}"><span data-lang="en">${en}</span><span data-lang="es">${es}</span></a></li>`
-  ).join("");
+  navLinks.innerHTML = NAV_ITEMS.map(function (item) {
+    return '<li><a href="' + item[0] + '"><span data-lang="en">' + item[1] + '</span><span data-lang="es">' + item[2] + "</span></a></li>";
+  }).join("");
 
-  const currentPage = window.location.pathname.split("/").pop() || "index.html";
-  navLinks.querySelectorAll("a").forEach((link) => {
+  var currentPage = window.location.pathname.split("/").pop() || "index.html";
+  navLinks.querySelectorAll("a").forEach(function (link) {
     if (link.getAttribute("href") === currentPage) link.classList.add("active");
   });
-  navToggle.addEventListener("click", () => {
-    const open = navLinks.classList.toggle("open");
+  navToggle.addEventListener("click", function () {
+    var open = navLinks.classList.toggle("open");
     navToggle.setAttribute("aria-expanded", open ? "true" : "false");
   });
-  navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => navLinks.classList.remove("open"));
+  navLinks.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () { navLinks.classList.remove("open"); });
   });
 }
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
+var observer = new IntersectionObserver(function (entries) {
+  entries.forEach(function (entry) {
     if (entry.isIntersecting) entry.target.classList.add("visible");
   });
 }, { threshold: 0.12 });
 
-document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+document.querySelectorAll(".reveal").forEach(function (element) { observer.observe(element); });
+
+applyLangDetails(document.body.classList.contains("lang-es") ? "es" : "en");

@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us - Deauty Labs</title>
-  <meta name="description" content="Juan Rodríguez Monti, founder and CEO of Deauty Labs — background, talks, and publications." />
+  <title>About — Deauty Labs | Security lab led by Juan Rodríguez Monti, CEO</title>
+  <meta name="description" content="Deauty Labs is a security lab led by Juan Rodríguez Monti, CEO: 20+ years in production engineering, co-founder of Fibona Software, author of Complex Systems at Scale." />
   <link rel="icon" href="assets/deauty-labs-mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body class="lang-en">
@@ -16,20 +16,17 @@
     <div class="nav-inner">
       <a class="brand" href="index.html">
         <svg class="brand-symbol" viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#EDF1F5" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
-          <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="#B9FF66" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#151511" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="#7D1F2D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
         </svg>
         Deauty <span>Labs</span>
       </a>
       <ul class="nav-links">
-        <li><a href="practice.html"><span data-lang="en">Practice</span><span data-lang="es">Práctica</span></a></li>
-        <li><a href="critical.html"><span data-lang="en">Critical Systems</span><span data-lang="es">Sistemas Críticos</span></a></li>
-        <li><a href="cloud.html"><span data-lang="en">Cloud</span><span data-lang="es">Cloud</span></a></li>
-        <li><a href="research.html"><span data-lang="en">Research</span><span data-lang="es">Research</span></a></li>
+        <li><a href="services.html"><span data-lang="en">Services</span><span data-lang="es">Servicios</span></a></li>
+        <li><a href="work.html"><span data-lang="en">Work</span><span data-lang="es">Trabajo</span></a></li>
         <li><a href="about.html"><span data-lang="en">About</span><span data-lang="es">Nosotros</span></a></li>
-        <li><a href="clients.html"><span data-lang="en">Clients</span><span data-lang="es">Clientes</span></a></li>
-        <li><a href="security.html"><span data-lang="en">Security</span><span data-lang="es">Seguridad</span></a></li>
-        <li><a href="media.html"><span data-lang="en">Media</span><span data-lang="es">Medios</span></a></li>
+        <li><a href="talks.html"><span data-lang="en">Talks</span><span data-lang="es">Charlas</span></a></li>
+        <li><a href="contact.html"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
       </ul>
       <div class="nav-actions">
         <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
@@ -39,45 +36,49 @@
           <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
           <button id="btn-es" onclick="setLang('es')">ES</button>
         </div>
-        <a class="nav-cta" href="contact.html"><span data-lang="en">Bring us a hard problem</span><span data-lang="es">Traenos un problema difícil</span></a>
+        <a class="nav-cta" href="contact.html"><span data-lang="en">Start a review</span><span data-lang="es">Iniciar revisión</span></a>
       </div>
     </div>
   </nav>
 
-  <div class="container page-nav">
-    <a class="back-link" href="index.html">&larr; <span data-lang="en">Back to home</span><span data-lang="es">Volver al inicio</span></a>
-  </div>
+  <div class="container page-nav"><a class="back-link" href="index.html">&larr; <span data-lang="en">Back to home</span><span data-lang="es">Volver al inicio</span></a></div>
 
   <main>
     <section id="about">
       <div class="container about-grid">
         <div class="about-copy reveal">
-          <div class="about-photo" aria-label="Juan Rodríguez Monti" style="background-image:url('assets/juan-photo.png')"></div>
-          <div class="eyebrow"><span data-lang="en">Leadership / background</span><span data-lang="es">Liderazgo / trayectoria</span></div>
-          <h2 class="section-title"><span data-lang="en">Experience behind the work.</span><span data-lang="es">Experiencia detrás del trabajo.</span></h2>
+          <div class="about-photo-wrap">
+            <div class="about-photo" aria-label="Juan Rodríguez Monti" style="background-image:url('assets/juan-photo.png')"></div>
+            <img class="about-stamp" src="assets/figures/lab-stamp.svg" alt="Deauty Labs independent security review seal" />
+          </div>
+          <div class="eyebrow"><span data-lang="en">About / Deauty Labs</span><span data-lang="es">Nosotros / Deauty Labs</span></div>
+          <h1 class="section-title"><span data-lang="en">A security lab built on twenty years of engineering.</span><span data-lang="es">Un security lab construido sobre veinte años de ingeniería.</span></h1>
           <p class="about-bio">
-            <span data-lang="en">Deauty Labs is led by Juan Rodríguez Monti. His background combines software architecture, engineering management, Cloud systems, application security, and technical education. His work includes leading an engineering team in Brussels, founding a software company in Buenos Aires, teaching computer science, contributing to Linux Magazine and ACM, and organizing Python community events. He is the author of <strong class="signal">Complex Systems at Scale</strong>.</span>
-            <span data-lang="es">Deauty Labs está liderado por Juan Rodríguez Monti. Su trayectoria combina arquitectura de software, gestión de ingeniería, sistemas Cloud, seguridad de aplicaciones y formación técnica. Su experiencia incluye el liderazgo de un equipo de ingeniería en Bruselas, la fundación de una empresa de software en Buenos Aires, la docencia en ciencias de la computación, contribuciones a Linux Magazine y ACM, y la organización de eventos de la comunidad Python. Es autor de <strong class="signal">Complex Systems at Scale</strong>.</span>
+            <span data-lang="en">Deauty Labs is a security lab led by <strong class="signal">Juan Rodríguez Monti</strong>, CEO. We review, test, and harden software where security, continuity, and correctness matter — from AI products and APIs to systems that cannot stop running.</span>
+            <span data-lang="es">Deauty Labs es un security lab liderado por <strong class="signal">Juan Rodríguez Monti</strong>, CEO. Revisamos, probamos y endurecemos software donde importan la seguridad, la continuidad y la corrección: desde productos de IA y APIs hasta sistemas que no pueden dejar de funcionar.</span>
           </p>
+          <p class="about-bio">
+            <span data-lang="en">The experience behind the lab: over the last twenty years, leading teams of 10–20 engineers across international projects, building and operating production systems, founding and leading a software company in Buenos Aires, architecting 20+ large web applications, teaching computer science, and writing a book.</span>
+            <span data-lang="es">La experiencia detrás del lab: durante los últimos veinte años, liderando equipos de 10 a 20 ingenieros en proyectos internacionales, construyendo y operando sistemas en producción, fundando y liderando una empresa de software en Buenos Aires, diseñando la arquitectura de más de 20 aplicaciones web de gran escala, enseñando ciencias de la computación y escribiendo un libro.</span>
+          </p>
+          <figure class="figure figure-wide">
+            <img src="assets/figures/career-timeline.svg" alt="Timeline of twenty years of engineering leadership" loading="lazy" />
+            <figcaption>Fig. 01 — Twenty years of engineering leadership across international projects.</figcaption>
+          </figure>
           <div class="about-subhead"><span data-lang="en">Selected experience</span><span data-lang="es">Experiencia seleccionada</span></div>
           <ul class="about-timeline">
             <li><b>01</b><span>
-              <span class="about-date"><span data-lang="en">2024 &mdash; Present / Brussels</span><span data-lang="es">2024 &mdash; Presente / Bruselas</span></span>
-              <strong>Software Engineering Manager</strong>
-              <span data-lang="en">Full ownership of architecture, backend, frontend, cloud, and security for a team of 10 engineers.</span><span data-lang="es">Responsabilidad integral de arquitectura, backend, frontend, cloud y seguridad para un equipo de 10 ingenieros.</span>
-            </span></li>
-            <li><b>02</b><span>
-              <span class="about-date"><span data-lang="en">2017 &mdash; 2021 / Buenos Aires</span><span data-lang="es">2017 &mdash; 2021 / Buenos Aires</span></span>
-              <strong>CEO &amp; Founder, Fibona Software</strong>
+              <span class="about-date"><span data-lang="en">2017 — 2021 / Buenos Aires</span><span data-lang="es">2017 — 2021 / Buenos Aires</span></span>
+              <strong>CEO &amp; Co-founder, Fibona Software</strong>
               <span data-lang="en">Co-founded and led a software development firm serving mid-to-large clients.</span><span data-lang="es">Cofundó y lideró una empresa de desarrollo de software para clientes medianos y grandes.</span>
             </span></li>
-            <li><b>03</b><span>
-              <span class="about-date"><span data-lang="en">2012 &mdash; 2016 / Junín</span><span data-lang="es">2012 &mdash; 2016 / Junín</span></span>
+            <li><b>02</b><span>
+              <span class="about-date"><span data-lang="en">2012 — 2016 / Junín</span><span data-lang="es">2012 — 2016 / Junín</span></span>
               <strong>Senior Engineering Manager, Lucnos Software</strong>
               <span data-lang="en">Directed architecture for 20+ medium-to-large-scale web applications.</span><span data-lang="es">Dirigió la arquitectura de más de 20 aplicaciones web de mediana y gran escala.</span>
             </span></li>
-            <li><b>04</b><span>
-              <span class="about-date"><span data-lang="en">2017 &mdash; 2023</span><span data-lang="es">2017 &mdash; 2023</span></span>
+            <li><b>03</b><span>
+              <span class="about-date"><span data-lang="en">2017 — 2023</span><span data-lang="es">2017 — 2023</span></span>
               <strong><span data-lang="en">Professor</span><span data-lang="es">Profesor</span>, UNNOBA</strong>
               <span data-lang="en">Taught computer science, data structures, and algorithms.</span><span data-lang="es">Profesor de ciencias de la computación, estructuras de datos y algoritmos.</span>
             </span></li>
@@ -97,8 +98,24 @@
             <div class="book-cover" aria-label="Complex Systems at Scale — book cover" style="background-image:url('assets/book-cover.png')"></div>
             <span class="tag">Book</span>
             <h4>Complex Systems at Scale</h4>
-            <p><span data-lang="en">A practitioner's guide from early architecture decisions to production security and AI-native systems &mdash; Next.js, FastAPI, and AWS. By Juan Rodríguez Monti.</span><span data-lang="es">Una guía práctica desde las primeras decisiones de arquitectura hasta la seguridad en producción y los sistemas AI-native &mdash; Next.js, FastAPI y AWS. Por Juan Rodríguez Monti.</span></p>
+            <p><span data-lang="en">A practitioner's guide from early architecture decisions to production security and AI-native systems — Next.js, FastAPI, and AWS.</span><span data-lang="es">Una guía práctica desde las primeras decisiones de arquitectura hasta la seguridad en producción y los sistemas AI-native — Next.js, FastAPI y AWS.</span></p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="eyebrow"><span data-lang="en">Work with us</span><span data-lang="es">Trabajar con nosotros</span></div>
+          <h2 class="section-title"><span data-lang="en">A security lab led by its CEO.</span><span data-lang="es">Un security lab liderado por su CEO.</span></h2>
+          <p class="section-lead"><span data-lang="en">No account managers, no handoff to a junior team. Juan Rodríguez Monti leads the lab and every engagement.</span><span data-lang="es">Sin account managers, sin traspaso a un equipo junior. Juan Rodríguez Monti lidera el lab y cada engagement.</span></p>
+        </div>
+        <div class="contact-email">
+          <span class="contact-email-label"><span data-lang="en">Start a conversation</span><span data-lang="es">Iniciar una conversación</span></span>
+          <a class="contact-email-link" href="mailto:hello@deauty.tech?subject=Scoping%20call">hello@deauty.tech</a>
+          <a class="btn btn-secondary" href="mailto:hello@deauty.tech?subject=Security%20review%20—%20scoping%20call"><span data-lang="en">Email us</span><span data-lang="es">Escribinos</span></a>
+          <p class="contact-email-note"><span data-lang="en">A short description is enough. No credentials or customer data in the first message.</span><span data-lang="es">Una descripción corta alcanza. Sin credenciales ni datos de clientes en el primer mensaje.</span></p>
         </div>
       </div>
     </section>
@@ -106,7 +123,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>Deauty Labs / Applied Research and Critical Systems</span>
+      <span>Deauty Labs / Security engineering for AI and high-stakes software</span>
       <span>© 2026 Deauty Labs</span>
       <a href="mailto:hello@deauty.tech">hello@deauty.tech</a>
     </div>

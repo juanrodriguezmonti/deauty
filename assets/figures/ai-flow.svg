@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
+  <title id="title">AI system flow and its attack surface</title>
+  <desc id="desc">Input passes through retrieval, model, tools, output and storage. Documents can inject retrieval, tools can reach internal APIs, and prompts can reach logs.</desc>
+  <defs>
+    <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#151511"/></marker>
+    <marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#7D1F2D"/></marker>
+  </defs>
+  <style>
+    .t{font-family:Menlo,Consolas,monospace;font-size:10.5px;fill:#151511}
+    .s{font-family:Menlo,Consolas,monospace;font-size:8.5px;fill:#6F7167}
+    .f{font-family:Menlo,Consolas,monospace;font-size:9px;letter-spacing:.08em;fill:#6F7167}
+    .r{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#7D1F2D}
+    .g{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#2C5F63}
+    .n{fill:#F7F5EF;stroke:#151511;stroke-width:1.2}
+    .c{fill:#F7F5EF;stroke:#2C5F63;stroke-width:1.2}
+    .l{stroke:#151511;stroke-width:1.1;fill:none}
+    .rd{stroke:#7D1F2D;stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+  </style>
+
+  <rect x="24" y="22" width="6" height="6" fill="#7D1F2D"/>
+  <text x="38" y="30" class="f">FIG. 02 — AI SURFACE</text>
+
+  <rect x="148" y="62" width="104" height="42" class="n"/>
+  <text x="200" y="80" text-anchor="middle" class="t">Documents</text>
+  <text x="200" y="94" text-anchor="middle" class="s">untrusted content</text>
+
+  <rect x="404" y="62" width="88" height="42" class="n"/>
+  <text x="448" y="80" text-anchor="middle" class="t">Internal APIs</text>
+  <text x="448" y="94" text-anchor="middle" class="s">privileged</text>
+
+  <rect x="24" y="160" width="92" height="46" class="n"/>
+  <text x="70" y="181" text-anchor="middle" class="t">Input</text>
+  <text x="70" y="196" text-anchor="middle" class="s">prompt</text>
+
+  <rect x="148" y="160" width="104" height="46" class="n"/>
+  <text x="200" y="181" text-anchor="middle" class="t">Retrieval</text>
+  <text x="200" y="196" text-anchor="middle" class="s">RAG / context</text>
+
+  <rect x="284" y="160" width="88" height="46" class="n"/>
+  <text x="328" y="181" text-anchor="middle" class="t">Model</text>
+  <text x="328" y="196" text-anchor="middle" class="s">LLM</text>
+
+  <rect x="404" y="160" width="88" height="46" class="n"/>
+  <text x="448" y="181" text-anchor="middle" class="t">Tools</text>
+  <text x="448" y="196" text-anchor="middle" class="s">agent actions</text>
+
+  <rect x="524" y="160" width="88" height="46" class="n"/>
+  <text x="568" y="181" text-anchor="middle" class="t">Output</text>
+  <text x="568" y="196" text-anchor="middle" class="s">answer</text>
+
+  <rect x="644" y="160" width="92" height="46" class="n"/>
+  <text x="690" y="181" text-anchor="middle" class="t">Storage</text>
+  <text x="690" y="196" text-anchor="middle" class="s">history</text>
+
+  <rect x="524" y="262" width="88" height="42" class="n"/>
+  <text x="568" y="280" text-anchor="middle" class="t">Logs</text>
+  <text x="568" y="294" text-anchor="middle" class="s">prompt + PII</text>
+
+  <line x1="116" y1="183" x2="144" y2="183" class="l" marker-end="url(#a)"/>
+  <line x1="252" y1="183" x2="280" y2="183" class="l" marker-end="url(#a)"/>
+  <line x1="372" y1="183" x2="400" y2="183" class="l" marker-end="url(#a)"/>
+  <line x1="492" y1="183" x2="520" y2="183" class="l" marker-end="url(#a)"/>
+  <line x1="612" y1="183" x2="640" y2="183" class="l" marker-end="url(#a)"/>
+
+  <line x1="200" y1="104" x2="200" y2="156" class="rd" marker-end="url(#ar)"/>
+  <text x="208" y="134" class="r">indirect injection</text>
+
+  <line x1="448" y1="160" x2="448" y2="108" class="rd" marker-end="url(#ar)"/>
+  <text x="456" y="136" class="r">egress</text>
+
+  <line x1="568" y1="206" x2="568" y2="258" class="l" marker-end="url(#a)"/>
+  <text x="576" y="236" class="s">sensitive prompt</text>
+
+  <text x="200" y="228" text-anchor="middle" class="g">ACL at retrieval</text>
+  <text x="448" y="228" text-anchor="middle" class="g">tool scope</text>
+
+  <rect x="24" y="330" width="8" height="8" class="n"/>
+  <text x="38" y="338" class="f">DATA FLOW</text>
+  <line x1="150" y1="334" x2="180" y2="334" class="rd"/>
+  <text x="188" y="338" class="f">ATTACK PATH</text>
+  <text x="330" y="338" class="s">The model is only one component of the surface.</text>
+</svg>

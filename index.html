@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Deauty Labs - AI, Applied Research and Critical Systems</title>
-  <meta name="description" content="Deauty Labs investigates difficult technical problems and engineers experimental, intelligent, and critical software systems." />
+  <title>Deauty Labs — Security reviews for AI and high-stakes software</title>
+  <meta name="description" content="Fixed-scope security assessments for AI products, APIs, and high-stakes software. Manual validation, reproducible evidence, and a remediation plan. Two to three weeks, fixed fee." />
   <link rel="icon" href="assets/deauty-labs-mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body class="lang-en">
@@ -16,20 +16,17 @@
     <div class="nav-inner">
       <a class="brand" href="index.html">
         <svg class="brand-symbol" viewBox="0 0 64 64" aria-hidden="true">
-          <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#EDF1F5" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
-          <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="#B9FF66" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#151511" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="#7D1F2D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
         </svg>
         Deauty <span>Labs</span>
       </a>
       <ul class="nav-links">
-        <li><a href="practice.html"><span data-lang="en">Practice</span><span data-lang="es">Práctica</span></a></li>
-        <li><a href="critical.html"><span data-lang="en">Critical Systems</span><span data-lang="es">Sistemas Críticos</span></a></li>
-        <li><a href="cloud.html"><span data-lang="en">Cloud</span><span data-lang="es">Cloud</span></a></li>
-        <li><a href="research.html"><span data-lang="en">Research</span><span data-lang="es">Research</span></a></li>
+        <li><a href="services.html"><span data-lang="en">Services</span><span data-lang="es">Servicios</span></a></li>
+        <li><a href="work.html"><span data-lang="en">Work</span><span data-lang="es">Trabajo</span></a></li>
         <li><a href="about.html"><span data-lang="en">About</span><span data-lang="es">Nosotros</span></a></li>
-        <li><a href="clients.html"><span data-lang="en">Clients</span><span data-lang="es">Clientes</span></a></li>
-        <li><a href="security.html"><span data-lang="en">Security</span><span data-lang="es">Seguridad</span></a></li>
-        <li><a href="media.html"><span data-lang="en">Media</span><span data-lang="es">Medios</span></a></li>
+        <li><a href="talks.html"><span data-lang="en">Talks</span><span data-lang="es">Charlas</span></a></li>
+        <li><a href="contact.html"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
       </ul>
       <div class="nav-actions">
         <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
@@ -39,7 +36,7 @@
           <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
           <button id="btn-es" onclick="setLang('es')">ES</button>
         </div>
-        <a class="nav-cta" href="contact.html"><span data-lang="en">Bring us a hard problem</span><span data-lang="es">Traenos un problema difícil</span></a>
+        <a class="nav-cta" href="contact.html"><span data-lang="en">Start a review</span><span data-lang="es">Iniciar revisión</span></a>
       </div>
     </div>
   </nav>
@@ -48,64 +45,227 @@
     <section id="hero">
       <div class="container hero-grid">
         <div>
-          <div class="hero-kicker"><i class="pulse"></i><span data-lang="en">Applied research / critical engineering</span><span data-lang="es">Research aplicado / ingeniería crítica</span></div>
+          <div class="hero-kicker"><i class="pulse"></i><span data-lang="en">Independent security lab</span><span data-lang="es">Security lab independiente</span></div>
           <h1 class="hero-title">
-            <span data-lang="en">We investigate what is <em>possible.</em><br />We engineer what must <em>work.</em></span>
-            <span data-lang="es">Investigamos lo <em>posible.</em><br />Diseñamos lo que tiene que <em>funcionar.</em></span>
+            <span data-lang="en">Security reviews for systems you <em>cannot</em> afford to get wrong.</span>
+            <span data-lang="es">Revisiones de seguridad para sistemas que no podés darte el lujo de <em>romper.</em></span>
           </h1>
           <p class="hero-sub">
-            <span data-lang="en">Deauty Labs is an applied engineering lab for uncertain, complex, experimental, and high-consequence software systems. We move from research and prototypes to dependable production.</span>
-            <span data-lang="es">Deauty Labs es un laboratorio de ingeniería aplicada para sistemas de software inciertos, experimentales y de alta exigencia. Pasamos de research y prototipos a producción confiable.</span>
+            <span data-lang="en">Deauty Labs runs fixed-scope security assessments for AI products, APIs, and high-stakes software. Two to three weeks of manual work, reproducible evidence, and a remediation plan your engineers can execute.</span>
+            <span data-lang="es">Deauty Labs hace evaluaciones de seguridad de alcance fijo para productos de IA, APIs y software crítico. Dos o tres semanas de trabajo manual, evidencia reproducible y un plan de remediación que tu equipo puede ejecutar.</span>
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="contact.html"><span data-lang="en">Bring us a hard problem</span><span data-lang="es">Traenos un problema difícil</span></a>
-            <a class="btn btn-secondary" href="research.html"><span data-lang="en">Explore the lab</span><span data-lang="es">Explorar el laboratorio</span></a>
+            <a class="btn btn-primary" href="contact.html"><span data-lang="en">Request a 30-min scoping call</span><span data-lang="es">Pedir una llamada de 30 min</span></a>
+            <a class="btn btn-secondary" href="services.html"><span data-lang="en">See services and pricing</span><span data-lang="es">Ver servicios y precios</span></a>
           </div>
+          <p class="hero-proof"><span data-lang="en">Two decades of production engineering. Co-founder of Fibona Software. Author of <em>Complex Systems at Scale</em>.</span><span data-lang="es">Dos décadas de ingeniería de producción. Cofundador de Fibona Software. Autor de <em>Complex Systems at Scale</em>.</span></p>
         </div>
 
-        <div class="hero-system reveal" aria-label="Research to production system">
-          <div class="hero-system-head"><span>DEAUTY_LAB / SYSTEM_MODEL</span><span>LIVE</span></div>
-          <div class="system-orbit">
-            <div class="orbit-ring orbit-ring-outer"></div>
-            <div class="orbit-ring orbit-ring-inner"></div>
-            <div class="orbit-scan"></div>
-            <div class="orbit-core"><small>DEAUTY LAB</small><strong>RESEARCH<br />→ PRODUCTION</strong><span>ACTIVE SYSTEM</span></div>
-            <div class="system-node node-r"><b>R-01</b><span data-lang="en">Unknown behavior</span><span data-lang="es">Comportamiento incierto</span><i>INVESTIGATE</i></div>
-            <div class="system-node node-e"><b>E-02</b><span data-lang="en">Experimental architecture</span><span data-lang="es">Arquitectura experimental</span><i>PROTOTYPE</i></div>
-            <div class="system-node node-v"><b>V-03</b><span data-lang="en">Evidence and evaluation</span><span data-lang="es">Evidencia y evaluación</span><i>VALIDATE</i></div>
-            <div class="system-node node-p"><b>P-04</b><span data-lang="en">Critical production system</span><span data-lang="es">Sistema crítico productivo</span><i>OPERATE</i></div>
+        <div class="review-panel" aria-label="Sample security review report structure">
+          <div class="review-head"><span>DEAUTY / SECURITY_REVIEW</span><span class="review-tag">SAMPLE REPORT</span></div>
+          <div class="review-scope">
+            <div><b>SURFACE</b><span>AI · API · WEB · CLOUD</span></div>
+            <div><b>WINDOW</b><span>2–3 WEEKS</span></div>
+            <div><b>MODE</b><span>MANUAL · GRAY-BOX</span></div>
+            <div><b>OUTPUT</b><span>EVIDENCE + FIX PLAN</span></div>
           </div>
-          <div class="hero-system-foot"><span>UNKNOWN → EVIDENCE</span><span>EVIDENCE → RELIABILITY</span></div>
+          <div class="review-block">
+            <div class="review-block-title"><span>FINDINGS</span><span>PRIORITIZED</span></div>
+            <div class="sev-row"><span>Critical</span><i style="--w:22%"></i><b>fix now</b></div>
+            <div class="sev-row"><span>High</span><i style="--w:46%"></i><b>this sprint</b></div>
+            <div class="sev-row"><span>Medium</span><i style="--w:70%"></i><b>hardening</b></div>
+            <div class="sev-row"><span>Retest</span><i style="--w:100%"></i><b>included</b></div>
+          </div>
+          <div class="review-foot"><span>AUTHORIZED SCOPE ONLY</span><span>EVIDENCE: ATTACHED</span></div>
         </div>
       </div>
     </section>
 
-    <div class="signals">
-      <div class="container signals-grid">
-        <div class="signal-item"><span class="signal-num">01</span><span data-lang="en">Research-led</span><span data-lang="es">Guiados por research</span></div>
-        <div class="signal-item"><span class="signal-num">02</span><span data-lang="en">Production-minded</span><span data-lang="es">Pensados para producción</span></div>
-        <div class="signal-item"><span class="signal-num">03</span><span data-lang="en">Secure by design</span><span data-lang="es">Secure by design</span></div>
-        <div class="signal-item"><span class="signal-num">04</span><span data-lang="en">Independent judgment</span><span data-lang="es">Criterio independiente</span></div>
+    <div class="params">
+      <div class="container params-grid">
+        <div><span class="param-label"><span data-lang="en">Typical window</span><span data-lang="es">Ventana típica</span></span><strong><span data-lang="en">2–3 weeks</span><span data-lang="es">2–3 semanas</span></strong></div>
+        <div><span class="param-label"><span data-lang="en">Engagement model</span><span data-lang="es">Modelo</span></span><strong><span data-lang="en">Fixed fee</span><span data-lang="es">Precio fijo</span></strong></div>
+        <div><span class="param-label"><span data-lang="en">Retest</span><span data-lang="es">Retest</span></span><strong><span data-lang="en">Included</span><span data-lang="es">Incluido</span></strong></div>
+        <div><span class="param-label"><span data-lang="en">Remediation Q&amp;A</span><span data-lang="es">Consultas de remediación</span></span><strong><span data-lang="en">30 days</span><span data-lang="es">30 días</span></strong></div>
       </div>
     </div>
 
-    <section id="thesis">
-      <div class="container thesis-grid reveal">
-        <div class="thesis-label">
-          <span data-lang="en">Our thesis<br />2026 / beyond</span>
-          <span data-lang="es">Nuestra tesis<br />2026 / en adelante</span>
+    <section id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span data-lang="en">Why teams bring us in</span><span data-lang="es">Por qué nos llaman</span></div>
+          <h2 class="section-title"><span data-lang="en">Security debt is invisible until it blocks a deal.</span><span data-lang="es">La deuda de seguridad es invisible hasta que frena un negocio.</span></h2>
+          <p class="section-lead"><span data-lang="en">You ship faster than your security process can keep up. Then an enterprise buyer sends a 40-page questionnaire, a fund asks for technical diligence, or an AI feature starts touching customer data nobody threat-modeled. You need an independent answer with evidence — not another scanner export.</span><span data-lang="es">Shipeás más rápido de lo que tu proceso de seguridad puede seguir. Después un cliente enterprise manda un cuestionario de 40 páginas, un fondo pide diligence técnica, o una feature de IA empieza a tocar datos de clientes que nadie modeló. Necesitás una respuesta independiente con evidencia, no otro export de scanner.</span></p>
         </div>
+        <div class="problem-grid reveal">
+          <article><h3><span data-lang="en">The enterprise deal is stuck</span><span data-lang="es">El deal enterprise está trabado</span></h3><p><span data-lang="en">Procurement wants a security opinion you can defend. We give you one: reproducible findings, severity, impact, and a fix plan.</span><span data-lang="es">Procurement quiere una opinión de seguridad que puedas defender. Te la damos: hallazgos reproducibles, severidad, impacto y plan de corrección.</span></p></article>
+          <article><h3><span data-lang="en">The AI feature is ahead of the review</span><span data-lang="es">La feature de IA va más rápido que el review</span></h3><p><span data-lang="en">Agents, tool calls, and RAG create trust boundaries most teams have never modeled. We test them before your users do.</span><span data-lang="es">Agentes, tool calls y RAG crean límites de confianza que la mayoría de los equipos nunca modeló. Los probamos antes que tus usuarios.</span></p></article>
+          <article><h3><span data-lang="en">The last audit missed the real path</span><span data-lang="es">La última auditoría no vio el camino real</span></h3><p><span data-lang="en">Scanners report patterns. Authorization, business logic, and abuse paths need manual validation. That is the work.</span><span data-lang="es">Los scanners reportan patrones. Autorización, lógica de negocio y caminos de abuso necesitan validación manual. Ese es el trabajo.</span></p></article>
+        </div>
+
+        <figure class="figure figure-wide">
+          <img src="assets/figures/attack-path.svg" alt="Diagram of a cross-tenant attack path from browser to database" loading="lazy" />
+          <figcaption>Fig. 01 — The path is usually a missing object-level check, not a missing scanner. Manual validation, confirmed impact.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="offers">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span data-lang="en">Engagements</span><span data-lang="es">Engagements</span></div>
+          <h2 class="section-title"><span data-lang="en">Fixed scope. Fixed fee. No hourly surprises.</span><span data-lang="es">Alcance fijo. Precio fijo. Sin sorpresas por hora.</span></h2>
+        </div>
+        <div class="rate-ledger reveal">
+          <article class="rate-row">
+            <div class="rate-main">
+              <span class="rate-label"><span data-lang="en">AI security</span><span data-lang="es">Seguridad de IA</span></span>
+              <h3><span data-lang="en">AI Security Review</span><span data-lang="es">Revisión de Seguridad de IA</span></h3>
+              <p><span data-lang="en">For teams shipping LLM features, agents, and RAG over customer data. Prompt injection, tool permissions, exfiltration, tenant isolation.</span><span data-lang="es">Para equipos que shipean features de LLM, agentes y RAG sobre datos de clientes. Prompt injection, permisos de tools, exfiltración, aislamiento entre tenants.</span></p>
+            </div>
+            <div class="rate-cell"><span class="rate-key"><span data-lang="en">Window</span><span data-lang="es">Ventana</span></span><strong><span data-lang="en">3 weeks</span><span data-lang="es">3 semanas</span></strong></div>
+            <div class="rate-cell"><span class="rate-key"><span data-lang="en">Fee</span><span data-lang="es">Fee</span></span><strong><span data-lang="en">from €24k</span><span data-lang="es">desde €24k</span></strong></div>
+            <a class="rate-link" href="services.html#ai"><span data-lang="en">Details</span><span data-lang="es">Detalle</span></a>
+          </article>
+
+          <article class="rate-row">
+            <div class="rate-main">
+              <span class="rate-label"><span data-lang="en">Product security</span><span data-lang="es">Seguridad de producto</span></span>
+              <h3><span data-lang="en">Product Security Review</span><span data-lang="es">Revisión de Seguridad de Producto</span></h3>
+              <p><span data-lang="en">For web, mobile, API, and cloud products that must survive real attackers. Authentication, access control, business logic, infrastructure.</span><span data-lang="es">Para productos web, mobile, API y cloud que tienen que resistir atacantes reales. Autenticación, control de acceso, lógica de negocio, infraestructura.</span></p>
+            </div>
+            <div class="rate-cell"><span class="rate-key"><span data-lang="en">Window</span><span data-lang="es">Ventana</span></span><strong><span data-lang="en">2–3 weeks</span><span data-lang="es">2–3 semanas</span></strong></div>
+            <div class="rate-cell"><span class="rate-key"><span data-lang="en">Fee</span><span data-lang="es">Fee</span></span><strong><span data-lang="en">from €18k</span><span data-lang="es">desde €18k</span></strong></div>
+            <a class="rate-link" href="services.html#product"><span data-lang="en">Details</span><span data-lang="es">Detalle</span></a>
+          </article>
+
+          <article class="rate-row">
+            <div class="rate-main">
+              <span class="rate-label"><span data-lang="en">Technical diligence</span><span data-lang="es">Diligence técnica</span></span>
+              <h3><span data-lang="en">Technical Due Diligence</span><span data-lang="es">Due Diligence Técnica</span></h3>
+              <p><span data-lang="en">For funds and acquirers who need a defensible technical read before signing. Architecture, security posture, delivery risk, red flags.</span><span data-lang="es">Para fondos y compradores que necesitan una lectura técnica defendible antes de firmar. Arquitectura, postura de seguridad, riesgo de delivery, red flags.</span></p>
+            </div>
+            <div class="rate-cell"><span class="rate-key"><span data-lang="en">Window</span><span data-lang="es">Ventana</span></span><strong><span data-lang="en">5–10 days</span><span data-lang="es">5–10 días</span></strong></div>
+            <div class="rate-cell"><span class="rate-key"><span data-lang="en">Fee</span><span data-lang="es">Fee</span></span><strong><span data-lang="en">from €15k</span><span data-lang="es">desde €15k</span></strong></div>
+            <a class="rate-link" href="services.html#diligence"><span data-lang="en">Details</span><span data-lang="es">Detalle</span></a>
+          </article>
+        </div>
+
+        <div class="rate-note reveal">
+          <div class="rate-main">
+            <span class="rate-label"><span data-lang="en">Ongoing</span><span data-lang="es">Continuo</span></span>
+            <h3><span data-lang="en">Fractional security architect</span><span data-lang="es">Arquitecto de seguridad fractional</span></h3>
+            <p><span data-lang="en">One to two days a week: threat modeling, design reviews, security roadmap, and a senior escalation point for your team.</span><span data-lang="es">Uno o dos días por semana: threat modeling, revisiones de diseño, roadmap de seguridad y un punto de escalamiento senior para tu equipo.</span></p>
+          </div>
+          <div class="rate-cell"><span class="rate-key"><span data-lang="en">Fee</span><span data-lang="es">Fee</span></span><strong><span data-lang="en">from €7.5k / month</span><span data-lang="es">desde €7.5k / mes</span></strong></div>
+          <a class="rate-link" href="contact.html"><span data-lang="en">Ask about availability</span><span data-lang="es">Consultar disponibilidad</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span data-lang="en">How it works</span><span data-lang="es">Cómo funciona</span></div>
+          <h2 class="section-title"><span data-lang="en">Four steps. No open-ended discovery.</span><span data-lang="es">Cuatro pasos. Sin discovery abierto.</span></h2>
+        </div>
+        <figure class="figure figure-wide">
+          <img src="assets/figures/engagement-timeline.svg" alt="Engagement timeline from scoping call to retest" loading="lazy" />
+          <figcaption>Fig. 02 — Fixed window: scoping, proposal in 48 hours, assessment, report and retest.</figcaption>
+        </figure>
+        <div class="process-grid reveal">
+          <article><span class="process-num">01</span><h3><span data-lang="en">Scoping call</span><span data-lang="es">Llamada de alcance</span></h3><p><span data-lang="en">30 minutes. We map the system, the decision, and the constraints. No charge, no pitch deck.</span><span data-lang="es">30 minutos. Mapeamos el sistema, la decisión y las restricciones. Sin costo y sin pitch deck.</span></p></article>
+          <article><span class="process-num">02</span><h3><span data-lang="en">Fixed proposal</span><span data-lang="es">Propuesta fija</span></h3><p><span data-lang="en">Within 48 hours: scope, price, dates, and what is explicitly out of scope. You approve before anything starts.</span><span data-lang="es">En 48 horas: alcance, precio, fechas y qué queda explícitamente afuera. Aprobás antes de que empiece cualquier cosa.</span></p></article>
+          <article><span class="process-num">03</span><h3><span data-lang="en">Assessment</span><span data-lang="es">Evaluación</span></h3><p><span data-lang="en">Two to three weeks of controlled manual testing. Critical findings reach you within 24 hours, not at the end.</span><span data-lang="es">Dos o tres semanas de testing manual controlado. Los hallazgos críticos te llegan en 24 horas, no al final.</span></p></article>
+          <article><span class="process-num">04</span><h3><span data-lang="en">Report and retest</span><span data-lang="es">Informe y retest</span></h3><p><span data-lang="en">Executive summary, reproducible findings, prioritized fixes, and a retest of corrected issues. 30 days of Q&amp;A.</span><span data-lang="es">Resumen ejecutivo, hallazgos reproducibles, correcciones priorizadas y retest de lo corregido. 30 días de consultas.</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proof-preview" class="proof-section">
+      <div class="container proof-grid">
         <div>
-          <p class="thesis-copy">
-            <span data-lang="en">The valuable systems of the next decade will not come from assembling more tools.</span>
-            <span data-lang="es">Los sistemas valiosos de la próxima década no van a surgir de ensamblar más herramientas.</span>
-            <strong data-lang="en"> They will come from turning uncertain ideas into evidence, and evidence into reliable engineering.</strong>
-            <strong data-lang="es"> Van a surgir de convertir ideas inciertas en evidencia, y evidencia en ingeniería confiable.</strong>
-          </p>
-          <p class="thesis-note">
-            <span data-lang="en">We are not a general-purpose software factory. We work where the problem is technically difficult, the path is unclear, or the system matters enough to demand deeper engineering.</span>
-            <span data-lang="es">No somos una fábrica generalista de software. Trabajamos donde el problema es técnicamente difícil, el camino no está claro o el sistema importa lo suficiente como para exigir ingeniería más profunda.</span>
-          </p>
+          <div class="eyebrow"><span data-lang="en">Selected work</span><span data-lang="es">Trabajo seleccionado</span></div>
+          <h2 class="section-title"><span data-lang="en">Evidence, not adjectives.</span><span data-lang="es">Evidencia, no adjetivos.</span></h2>
+          <p class="section-lead"><span data-lang="en">Most of this work stays confidential. What we can show is the shape of it: the surface, the constraint, the method, and what changed. Names stay private; the engineering does not.</span><span data-lang="es">La mayor parte de este trabajo es confidencial. Lo que sí podemos mostrar es su forma: la superficie, la restricción, el método y qué cambió. Los nombres quedan privados; la ingeniería no.</span></p>
+          <a class="btn btn-secondary" href="work.html"><span data-lang="en">See how we handle confidentiality</span><span data-lang="es">Ver cómo manejamos la confidencialidad</span></a>
+        </div>
+        <div class="proof-card">
+          <div class="case-head"><span>ENGAGEMENT_RECORD / 01</span><span>ANONYMIZED</span></div>
+          <div class="case-row"><span>SECTOR</span><strong><span data-lang="en">CRITICAL DIGITAL SERVICE</span><span data-lang="es">SERVICIO DIGITAL CRÍTICO</span></strong></div>
+          <div class="case-row"><span>SURFACE</span><strong>WEB · MOBILE · API · CLOUD</strong></div>
+          <div class="case-row"><span>CONSTRAINT</span><strong><span data-lang="en">CONTINUITY REQUIRED</span><span data-lang="es">CONTINUIDAD REQUERIDA</span></strong></div>
+          <div class="case-row"><span>WINDOW</span><strong>3 WEEKS</strong></div>
+          <div class="proof-card-body">
+            <small><span data-lang="en">WORK PERFORMED</span><span data-lang="es">TRABAJO REALIZADO</span></small>
+            <p><span data-lang="en">Defined scope and rules of engagement, validated high-impact behavior manually, raised material risk during execution, and delivered an ordered remediation path with retest criteria.</span><span data-lang="es">Definición de alcance y reglas de ejecución, validación manual de comportamientos de alto impacto, comunicación de riesgos relevantes durante el trabajo y entrega de un camino de remediación ordenado con criterios de retest.</span></p>
+          </div>
+          <div class="case-foot"><span>IDENTITY: PROTECTED</span><span class="case-status">EVIDENCE: AVAILABLE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fit">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span data-lang="en">Fit</span><span data-lang="es">Encaje</span></div>
+          <h2 class="section-title"><span data-lang="en">A good review starts with a clear yes or no.</span><span data-lang="es">Una buena revisión empieza con un sí o un no claro.</span></h2>
+        </div>
+        <div class="fit-grid reveal">
+          <div class="fit-col fit-yes">
+            <h3><span data-lang="en">Good fit</span><span data-lang="es">Buen encaje</span></h3>
+            <ul>
+              <li><span data-lang="en">Series A–C SaaS selling to enterprise buyers</span><span data-lang="es">SaaS Serie A–C que vende a clientes enterprise</span></li>
+              <li><span data-lang="en">AI product teams shipping agents or RAG to production</span><span data-lang="es">Equipos de producto de IA que llevan agentes o RAG a producción</span></li>
+              <li><span data-lang="en">Fintech, health, and regulated products where failure is costly</span><span data-lang="es">Fintech, salud y productos regulados donde una falla cuesta caro</span></li>
+              <li><span data-lang="en">Funds that need technical diligence before a deal</span><span data-lang="es">Fondos que necesitan diligence técnica antes de un deal</span></li>
+              <li><span data-lang="en">Teams that will give access to engineers, not just a form</span><span data-lang="es">Equipos que dan acceso a ingenieros, no solo un formulario</span></li>
+            </ul>
+          </div>
+          <div class="fit-col fit-no">
+            <h3><span data-lang="en">Not a fit</span><span data-lang="es">No encaja</span></h3>
+            <ul>
+              <li><span data-lang="en">A compliance checkbox with no engineering access</span><span data-lang="es">Un checkbox de compliance sin acceso a ingeniería</span></li>
+              <li><span data-lang="en">Lowest-price procurement processes</span><span data-lang="es">Procesos de compra por menor precio</span></li>
+              <li><span data-lang="en">Active incident response with 24/7 on-call</span><span data-lang="es">Respuesta a incidentes activa con guardia 24/7</span></li>
+              <li><span data-lang="en">Engagements below €10k</span><span data-lang="es">Engagements por debajo de €10k</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span data-lang="en">Questions</span><span data-lang="es">Preguntas</span></div>
+          <h2 class="section-title"><span data-lang="en">The things buyers ask first.</span><span data-lang="es">Lo que preguntan primero.</span></h2>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary><span data-lang="en">How long does an engagement take?</span><span data-lang="es">¿Cuánto dura un engagement?</span></summary>
+            <p><span data-lang="en">Two to three weeks for a security review, five to ten days for technical diligence. The fixed proposal includes the exact window and the people involved.</span><span data-lang="es">Dos o tres semanas para una revisión de seguridad, cinco a diez días para diligence técnica. La propuesta fija incluye la ventana exacta y las personas involucradas.</span></p>
+          </details>
+          <details>
+            <summary><span data-lang="en">Is the price really fixed?</span><span data-lang="es">¿El precio es realmente fijo?</span></summary>
+            <p><span data-lang="en">Yes. We scope the surface before quoting. If the scope changes materially, we stop, re-scope, and you approve a new fixed price. No hourly billing.</span><span data-lang="es">Sí. Definimos la superficie antes de cotizar. Si el alcance cambia de forma material, frenamos, redefinimos y aprobás un nuevo precio fijo. Sin facturación por hora.</span></p>
+          </details>
+          <details>
+            <summary><span data-lang="en">Do you sign an NDA?</span><span data-lang="es">¿Firman un NDA?</span></summary>
+            <p><span data-lang="en">Yes, before any technical detail is shared. We can use your NDA or provide ours. No client names or logos are published without written permission.</span><span data-lang="es">Sí, antes de compartir cualquier detalle técnico. Podemos usar tu NDA o el nuestro. No publicamos nombres ni logos de clientes sin permiso escrito.</span></p>
+          </details>
+          <details>
+            <summary><span data-lang="en">Who leads an engagement?</span><span data-lang="es">¿Quién lidera un engagement?</span></summary>
+            <p><span data-lang="en">Deauty Labs is led by Juan Rodríguez Monti, CEO. He leads every engagement. For larger scopes, vetted senior specialists are added and named in the proposal. You always know who is testing your system.</span><span data-lang="es">Deauty Labs está liderado por Juan Rodríguez Monti, CEO. Él lidera cada engagement. Para alcances más grandes se suman especialistas senior verificados, nombrados en la propuesta. Siempre sabés quién está probando tu sistema.</span></p>
+          </details>
+          <details>
+            <summary><span data-lang="en">Does this replace a SOC 2 or ISO 27001 audit?</span><span data-lang="es">¿Esto reemplaza una auditoría SOC 2 o ISO 27001?</span></summary>
+            <p><span data-lang="en">No. A security review produces technical evidence that supports those programs, but certification requires an accredited auditor. We tell you plainly what the work does and does not cover.</span><span data-lang="es">No. Una revisión de seguridad produce evidencia técnica que apoya esos programas, pero la certificación requiere un auditor acreditado. Decimos con claridad qué cubre y qué no cubre el trabajo.</span></p>
+          </details>
+          <details>
+            <summary><span data-lang="en">Can you work with our team remotely?</span><span data-lang="es">¿Pueden trabajar con nuestro equipo en remoto?</span></summary>
+            <p><span data-lang="en">Yes. We work across EU and US time zones, with async updates and scheduled checkpoints. Critical findings are escalated immediately through an agreed channel.</span><span data-lang="es">Sí. Trabajamos en husos de EU y US, con updates asincrónicos y checkpoints agendados. Los hallazgos críticos se escalan de inmediato por un canal acordado.</span></p>
+          </details>
         </div>
       </div>
     </section>
@@ -113,14 +273,15 @@
     <section id="contact">
       <div class="container contact-grid">
         <div>
-          <div class="eyebrow"><span data-lang="en">Start an inquiry</span><span data-lang="es">Iniciar una consulta</span></div>
-          <h2 class="section-title"><span data-lang="en">Bring us the problem that does not fit a standard brief.</span><span data-lang="es">Traenos el problema que no entra en un brief estándar.</span></h2>
-          <p class="section-lead"><span data-lang="en">Tell us what is unknown, what is at stake, and what a useful outcome would change.</span><span data-lang="es">Contanos qué se desconoce, qué está en juego y qué cambiaría un resultado útil.</span></p>
+          <div class="eyebrow"><span data-lang="en">Start here</span><span data-lang="es">Empezar acá</span></div>
+          <h2 class="section-title"><span data-lang="en">Tell us what you are shipping — and what would go wrong if it failed.</span><span data-lang="es">Contanos qué estás shipeando y qué pasaría si fallara.</span></h2>
+          <p class="section-lead"><span data-lang="en">A 30-minute scoping call is enough to know whether this is a fit. If it is not, we will say so and point you somewhere better.</span><span data-lang="es">Una llamada de 30 minutos alcanza para saber si hay encaje. Si no lo hay, te lo decimos y te orientamos a otro lado.</span></p>
         </div>
         <div class="contact-email">
-          <span class="contact-email-label"><span data-lang="en">Email us directly</span><span data-lang="es">Escribinos directamente</span></span>
-          <a class="contact-email-link" href="mailto:hello@deauty.tech">hello@deauty.tech</a>
-          <p class="contact-email-note"><span data-lang="en">Do not include secrets or regulated records in the first message.</span><span data-lang="es">No incluyas secretos ni registros regulados en el primer mensaje.</span></p>
+          <span class="contact-email-label"><span data-lang="en">Write to us</span><span data-lang="es">Escribinos</span></span>
+          <a class="contact-email-link" href="mailto:hello@deauty.tech?subject=Security%20review%20—%20scoping%20call">hello@deauty.tech</a>
+          <a class="btn btn-primary" href="mailto:hello@deauty.tech?subject=Security%20review%20—%20scoping%20call"><span data-lang="en">Email us</span><span data-lang="es">Escribinos</span></a>
+          <p class="contact-email-note"><span data-lang="en">Include the system, the timeline, and the decision you are trying to make. Do not send credentials or customer data.</span><span data-lang="es">Incluí el sistema, el timeline y la decisión que estás tratando de tomar. No mandes credenciales ni datos de clientes.</span></p>
         </div>
       </div>
     </section>
@@ -128,7 +289,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>Deauty Labs / Applied Research and Critical Systems</span>
+      <span>Deauty Labs / Security engineering for AI and high-stakes software</span>
       <span>© 2026 Deauty Labs</span>
       <a href="mailto:hello@deauty.tech">hello@deauty.tech</a>
     </div>

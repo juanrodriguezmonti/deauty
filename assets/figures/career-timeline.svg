@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Twenty years of engineering leadership</title>
+  <desc id="desc">A timeline of international engineering leadership, Lucnos Software, Fibona Software and teaching at UNNOBA.</desc>
+  <style>
+    .t{font-family:Menlo,Consolas,monospace;font-size:9.5px;fill:#151511}
+    .s{font-family:Menlo,Consolas,monospace;font-size:8.5px;fill:#6F7167}
+    .f{font-family:Menlo,Consolas,monospace;font-size:9px;letter-spacing:.08em;fill:#6F7167}
+    .y{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#6F7167}
+    .l{stroke:#151511;stroke-width:1;fill:none}
+  </style>
+
+  <rect x="24" y="22" width="6" height="6" fill="#7D1F2D"/>
+  <text x="38" y="30" class="f">FIG. 04 — TWENTY YEARS</text>
+
+  <line x1="60" y1="210" x2="940" y2="210" class="l"/>
+  <g class="y">
+    <text x="60" y="230" text-anchor="middle">2006</text>
+    <text x="324" y="230" text-anchor="middle">2012</text>
+    <text x="544" y="230" text-anchor="middle">2017</text>
+    <text x="720" y="230" text-anchor="middle">2021</text>
+    <text x="808" y="230" text-anchor="middle">2023</text>
+    <text x="940" y="230" text-anchor="middle">2026</text>
+  </g>
+  <g class="l">
+    <line x1="60" y1="204" x2="60" y2="216"/>
+    <line x1="324" y1="204" x2="324" y2="216"/>
+    <line x1="544" y1="204" x2="544" y2="216"/>
+    <line x1="720" y1="204" x2="720" y2="216"/>
+    <line x1="808" y1="204" x2="808" y2="216"/>
+    <line x1="940" y1="204" x2="940" y2="216"/>
+  </g>
+
+  <rect x="60" y="76" width="880" height="10" fill="#151511" opacity=".12"/>
+  <text x="60" y="68" class="t">International engineering leadership</text>
+  <text x="940" y="68" text-anchor="end" class="s">teams of 10–20 engineers</text>
+
+  <rect x="324" y="108" width="176" height="10" fill="#2C5F63"/>
+  <text x="332" y="100" class="t">Senior Engineering Manager, Lucnos</text>
+
+  <rect x="544" y="140" width="176" height="10" fill="#7D1F2D"/>
+  <text x="552" y="132" class="t">CEO &amp; Co-founder, Fibona Software</text>
+
+  <rect x="544" y="172" width="264" height="10" fill="#96610F"/>
+  <text x="552" y="164" class="t">Professor, UNNOBA</text>
+
+  <text x="60" y="252" class="s">Selected roles. International projects, remote and distributed teams.</text>
+</svg>

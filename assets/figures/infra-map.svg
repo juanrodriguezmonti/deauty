@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+  <title id="title">Infrastructure and identity surface</title>
+  <desc id="desc">A public edge reaches an application, a service, a worker and a container. Data and identity sit below, with a public bucket and an over-permissive role.</desc>
+  <defs>
+    <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#151511"/></marker>
+    <marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#7D1F2D"/></marker>
+  </defs>
+  <style>
+    .t{font-family:Menlo,Consolas,monospace;font-size:10.5px;fill:#151511}
+    .s{font-family:Menlo,Consolas,monospace;font-size:8.5px;fill:#6F7167}
+    .f{font-family:Menlo,Consolas,monospace;font-size:9px;letter-spacing:.08em;fill:#6F7167}
+    .r{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#7D1F2D}
+    .g{font-family:Menlo,Consolas,monospace;font-size:9px;fill:#2C5F63}
+    .n{fill:#F7F5EF;stroke:#151511;stroke-width:1.2}
+    .c{fill:#F7F5EF;stroke:#2C5F63;stroke-width:1.2}
+    .l{stroke:#151511;stroke-width:1.1;fill:none}
+    .rd{stroke:#7D1F2D;stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+    .am{stroke:#96610F;stroke-width:1.2;fill:none;stroke-dasharray:3 4}
+  </style>
+
+  <rect x="24" y="22" width="6" height="6" fill="#7D1F2D"/>
+  <text x="38" y="30" class="f">FIG. 03 — INFRASTRUCTURE</text>
+
+  <text x="24" y="66" class="f">PUBLIC</text>
+  <text x="24" y="166" class="f">WORKLOAD</text>
+  <text x="24" y="266" class="f">DATA / IDENTITY</text>
+
+  <rect x="60" y="80" width="100" height="40" class="n"/>
+  <text x="110" y="105" text-anchor="middle" class="t">Internet</text>
+
+  <rect x="200" y="80" width="88" height="40" class="n"/>
+  <text x="244" y="105" text-anchor="middle" class="t">WAF</text>
+
+  <rect x="328" y="80" width="88" height="40" class="n"/>
+  <text x="372" y="105" text-anchor="middle" class="t">App</text>
+
+  <rect x="200" y="180" width="96" height="40" class="n"/>
+  <text x="248" y="205" text-anchor="middle" class="t">Service</text>
+
+  <rect x="328" y="180" width="96" height="40" class="n"/>
+  <text x="376" y="205" text-anchor="middle" class="t">Worker</text>
+
+  <rect x="456" y="180" width="96" height="40" class="n"/>
+  <text x="504" y="205" text-anchor="middle" class="t">Container</text>
+
+  <rect x="584" y="180" width="96" height="40" class="c"/>
+  <text x="632" y="205" text-anchor="middle" class="t">Logs</text>
+
+  <rect x="200" y="280" width="96" height="40" class="n"/>
+  <text x="248" y="305" text-anchor="middle" class="t">Database</text>
+
+  <rect x="328" y="280" width="96" height="40" class="n"/>
+  <text x="376" y="305" text-anchor="middle" class="t">Bucket</text>
+
+  <rect x="456" y="280" width="96" height="40" class="n"/>
+  <text x="504" y="305" text-anchor="middle" class="t">IAM</text>
+
+  <rect x="584" y="280" width="96" height="40" class="n"/>
+  <text x="632" y="305" text-anchor="middle" class="t">Secrets</text>
+
+  <line x1="160" y1="100" x2="196" y2="100" class="l" marker-end="url(#a)"/>
+  <line x1="288" y1="100" x2="324" y2="100" class="l" marker-end="url(#a)"/>
+  <path d="M372 120 L372 150 L248 150 L248 176" class="l" marker-end="url(#a)"/>
+  <line x1="372" y1="120" x2="376" y2="176" class="l" marker-end="url(#a)"/>
+  <line x1="248" y1="220" x2="248" y2="276" class="l" marker-end="url(#a)"/>
+  <line x1="376" y1="220" x2="376" y2="276" class="l" marker-end="url(#a)"/>
+  <line x1="504" y1="220" x2="632" y2="220" class="l" marker-end="url(#a)"/>
+  <line x1="504" y1="280" x2="376" y2="224" class="am" marker-end="url(#a)"/>
+  <line x1="632" y1="280" x2="504" y2="224" class="am" marker-end="url(#a)"/>
+
+  <path d="M60 100 L36 100 L36 340 L376 340 L376 324" class="rd" marker-end="url(#ar)"/>
+  <text x="120" y="332" class="r">public bucket</text>
+
+  <text x="462" y="338" class="r">role reads all tenants</text>
+  <text x="590" y="338" class="g">secrets in env</text>
+  <text x="584" y="246" class="g">detection</text>
+
+  <rect x="24" y="382" width="8" height="8" class="n"/>
+  <text x="38" y="390" class="f">COMPONENT</text>
+  <line x1="150" y1="386" x2="180" y2="386" class="rd"/>
+  <text x="188" y="390" class="f">EXPOSED PATH</text>
+  <line x1="330" y1="386" x2="360" y2="386" class="am"/>
+  <text x="368" y="390" class="f">IAM BOUNDARY</text>
+  <rect x="500" y="382" width="8" height="8" class="c"/>
+  <text x="514" y="390" class="f">DETECTION</text>
+</svg>

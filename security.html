@@ -3,29 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Security - Deauty Labs</title>
-  <meta name="description" content="Application security, penetration testing, API abuse testing, mobile assessment, and controlled security engineering by Deauty Labs." />
+  <title>Security assessment method — Deauty Labs</title>
+  <meta name="description" content="How Deauty Labs runs manual product security assessments: scope, discovery, controlled exploitation, remediation, and retest across web, mobile, APIs, and cloud." />
   <link rel="icon" href="assets/deauty-labs-mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body class="lang-en">
   <nav>
     <div class="nav-inner">
-      <a class="brand" href="index.html"><svg class="brand-symbol" viewBox="0 0 64 64" aria-hidden="true"><path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#EDF1F5" stroke-width="6"/><path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="#B9FF66" stroke-width="6"/></svg>Deauty <span>Labs</span></a>
+      <a class="brand" href="index.html"><svg class="brand-symbol" viewBox="0 0 64 64" aria-hidden="true"><path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#151511" stroke-width="6"/><path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="#7D1F2D" stroke-width="6"/></svg>Deauty <span>Labs</span></a>
       <ul class="nav-links">
-        <li><a href="practice.html"><span data-lang="en">Practice</span><span data-lang="es">Práctica</span></a></li>
-        <li><a href="critical.html"><span data-lang="en">Critical Systems</span><span data-lang="es">Sistemas Críticos</span></a></li>
-        <li><a href="cloud.html"><span data-lang="en">Cloud</span><span data-lang="es">Cloud</span></a></li>
-        <li><a href="research.html"><span data-lang="en">Research</span><span data-lang="es">Research</span></a></li>
+        <li><a href="services.html"><span data-lang="en">Services</span><span data-lang="es">Servicios</span></a></li>
+        <li><a href="work.html"><span data-lang="en">Work</span><span data-lang="es">Trabajo</span></a></li>
         <li><a href="about.html"><span data-lang="en">About</span><span data-lang="es">Nosotros</span></a></li>
-        <li><a href="clients.html"><span data-lang="en">Clients</span><span data-lang="es">Clientes</span></a></li>
-        <li><a href="security.html"><span data-lang="en">Security</span><span data-lang="es">Seguridad</span></a></li>
-        <li><a href="media.html"><span data-lang="en">Media</span><span data-lang="es">Medios</span></a></li>
+        <li><a href="talks.html"><span data-lang="en">Talks</span><span data-lang="es">Charlas</span></a></li>
+        <li><a href="contact.html"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
       </ul>
-      <div class="nav-actions"><button id="nav-toggle" class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button><div id="lang-toggle"><button id="btn-en" class="active" onclick="setLang('en')">EN</button><button id="btn-es" onclick="setLang('es')">ES</button></div><a class="nav-cta" href="contact.html"><span data-lang="en">Bring us a hard problem</span><span data-lang="es">Traenos un problema difícil</span></a></div>
+      <div class="nav-actions"><button id="nav-toggle" class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button><div id="lang-toggle"><button id="btn-en" class="active" onclick="setLang('en')">EN</button><button id="btn-es" onclick="setLang('es')">ES</button></div><a class="nav-cta" href="contact.html"><span data-lang="en">Start a review</span><span data-lang="es">Iniciar revisión</span></a></div>
     </div>
   </nav>
 
@@ -50,14 +47,28 @@
       </div>
     </section>
 
+    <div class="security-package-strip">
+      <div class="container security-package-inner">
+        <div>
+          <span class="svc-id">FIXED-SCOPE PACKAGE</span>
+          <strong><span data-lang="en">Product Security Review · from €18k · 2–3 weeks</span><span data-lang="es">Revisión de Seguridad de Producto · desde €18k · 2–3 semanas</span></strong>
+        </div>
+        <a class="btn btn-primary" href="services.html#product"><span data-lang="en">See what is included</span><span data-lang="es">Ver qué incluye</span></a>
+      </div>
+    </div>
+
     <section class="security-scope">
       <div class="container">
         <div class="section-head"><div class="eyebrow"><span data-lang="en">Assessment surface</span><span data-lang="es">Superficie de evaluación</span></div><h2 class="section-title"><span data-lang="en">From interface to invariant.</span><span data-lang="es">De la interfaz al invariante.</span></h2></div>
+        <figure class="figure figure-wide">
+          <img src="assets/figures/infra-map.svg" alt="Infrastructure and identity map with an exposed public bucket and an over-permissive role" loading="lazy" />
+          <figcaption>Fig. 01 — The application is only the top layer; identity, storage and detection are part of the assessment.</figcaption>
+        </figure>
         <div class="scope-grid">
-          <article><span class="scope-id">01 / WEB</span><h3><span data-lang="en">Web applications</span><span data-lang="es">Aplicaciones Web</span></h3><p><span data-lang="en">Authentication, authorization, sessions, access control, input handling, SSRF, information exposure, configuration, and business logic.</span><span data-lang="es">Autenticación, autorización, sesiones, control de acceso, validación de entradas, SSRF, exposición de información, configuración y lógica de negocio.</span></p></article>
-          <article><span class="scope-id">02 / MOBILE</span><h3><span data-lang="en">Android and iOS</span><span data-lang="es">Android e iOS</span></h3><p><span data-lang="en">Local storage, embedded secrets, TLS behavior, deep links, request manipulation, backend communication, and authorization across roles.</span><span data-lang="es">Almacenamiento local, secretos embebidos, comportamiento TLS, deep links, manipulación de requests, comunicación con backend y autorización entre perfiles.</span></p></article>
-          <article><span class="scope-id">03 / API</span><h3>APIs</h3><p><span data-lang="en">Endpoint coverage, BOLA/IDOR, object- and function-level access, parameter tampering, replay, integrity, and backend business logic.</span><span data-lang="es">Cobertura de endpoints, BOLA/IDOR, acceso a objetos y funciones, manipulación de parámetros, replay, integridad y lógica de negocio backend.</span></p></article>
-          <article><span class="scope-id">04 / ABUSE</span><h3><span data-lang="en">Controls under pressure</span><span data-lang="es">Controles bajo presión</span></h3><p><span data-lang="en">Rate limiting and throttling across WAF, gateway, and application layers; burst behavior, bypass paths, race conditions, atomicity, and idempotency.</span><span data-lang="es">Rate limiting y throttling en WAF, gateway y aplicación; bursts, caminos de bypass, race conditions, atomicidad e idempotencia.</span></p></article>
+          <article><span class="scope-id">Web</span><h3><span data-lang="en">Web applications</span><span data-lang="es">Aplicaciones Web</span></h3><p><span data-lang="en">Authentication, authorization, sessions, access control, input handling, SSRF, information exposure, configuration, and business logic.</span><span data-lang="es">Autenticación, autorización, sesiones, control de acceso, validación de entradas, SSRF, exposición de información, configuración y lógica de negocio.</span></p></article>
+          <article><span class="scope-id">Mobile</span><h3><span data-lang="en">Android and iOS</span><span data-lang="es">Android e iOS</span></h3><p><span data-lang="en">Local storage, embedded secrets, TLS behavior, deep links, request manipulation, backend communication, and authorization across roles.</span><span data-lang="es">Almacenamiento local, secretos embebidos, comportamiento TLS, deep links, manipulación de requests, comunicación con backend y autorización entre perfiles.</span></p></article>
+          <article><span class="scope-id">APIs</span><h3>APIs</h3><p><span data-lang="en">Endpoint coverage, BOLA/IDOR, object- and function-level access, parameter tampering, replay, integrity, and backend business logic.</span><span data-lang="es">Cobertura de endpoints, BOLA/IDOR, acceso a objetos y funciones, manipulación de parámetros, replay, integridad y lógica de negocio backend.</span></p></article>
+          <article><span class="scope-id">Abuse controls</span><h3><span data-lang="en">Controls under pressure</span><span data-lang="es">Controles bajo presión</span></h3><p><span data-lang="en">Rate limiting and throttling across WAF, gateway, and application layers; burst behavior, bypass paths, race conditions, atomicity, and idempotency.</span><span data-lang="es">Rate limiting y throttling en WAF, gateway y aplicación; bursts, caminos de bypass, race conditions, atomicidad e idempotencia.</span></p></article>
         </div>
       </div>
     </section>
@@ -89,7 +100,7 @@
     <section id="contact"><div class="container contact-grid"><div><div class="eyebrow"><span data-lang="en">Start securely</span><span data-lang="es">Empezar de forma segura</span></div><h2 class="section-title"><span data-lang="en">Define the risk before testing the system.</span><span data-lang="es">Definamos el riesgo antes de probar el sistema.</span></h2><p class="section-lead"><span data-lang="en">We can help shape the scope, environment, access model, and rules of engagement before proposing an assessment.</span><span data-lang="es">Podemos ayudar a definir alcance, ambiente, modelo de acceso y reglas de ejecución antes de proponer una evaluación.</span></p></div><div class="contact-email"><span class="contact-email-label"><span data-lang="en">Email us directly</span><span data-lang="es">Escribinos directamente</span></span><a class="contact-email-link" href="mailto:hello@deauty.tech">hello@deauty.tech</a><p class="contact-email-note"><span data-lang="en">Do not include credentials, secrets, or sensitive evidence in the first message.</span><span data-lang="es">No incluyas credenciales, secretos ni evidencia sensible en el primer mensaje.</span></p></div></div></section>
   </main>
 
-  <footer><div class="container footer-inner"><span>Deauty Labs / Applied Research and Critical Systems</span><span>© 2026 Deauty Labs</span><a href="mailto:hello@deauty.tech">hello@deauty.tech</a></div></footer>
+  <footer><div class="container footer-inner"><span>Deauty Labs / Security engineering for AI and high-stakes software</span><span>© 2026 Deauty Labs</span><a href="mailto:hello@deauty.tech">hello@deauty.tech</a></div></footer>
   <script src="assets/main.js"></script>
 </body>
 </html>
