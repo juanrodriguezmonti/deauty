@@ -1,75 +1,90 @@
-# Before publishing
+# Antes de publicar — Deauty Labs v4
 
-This is the repositioned site: one clear offer, fixed pricing, proof structure, and a contact path that does not require a sales sequence. Everything is static — no build step.
+Rediseño completo: dos prácticas (Seguridad / IA), ofertas sin precio visible, español por defecto con toggle a inglés. Todo es estático, sin build step.
 
-## 1. Fill the real numbers (work.html)
+## 1. Lo que falta de tu lado (importante)
 
-The only placeholders in the site are in `work.html`, inside the featured engagement record. They are visually marked in orange:
+El sitio no tiene precios a propósito: se conversan en la llamada. Pero le faltan **pruebas reales**. Antes de mandar tráfico:
 
-- `[add real count]` — critical paths confirmed
-- `[add real duration]` — remediation plan delivery time
-- `[add real count]` — issues closed in the retest
+- **Testimonio del cliente satisfecho.** Dos o tres líneas, con nombre, rol y empresa (o “CTO, fintech Serie A” si prefiere anonimato). Pedile permiso escrito.
+- **Un caso anonimizado con números reales.** Cuántos hallazgos críticos, cuánto tardó el plan, qué se cerró en el retest. Si no se puede publicar, no se publica: no inventar.
+- **Un referido.** Preguntale a ese cliente si conoce a alguien con el mismo problema. Es el canal más barato que tenés.
+- **Una imagen OG 1200×630** para que LinkedIn y WhatsApp no muestren un link pelado.
 
-Nothing was invented. If the real engagement cannot be quantified, delete those three lines instead of filling them with estimates.
+Los lugares para insertarlos están marcados con comentarios en el HTML (`<!-- testimonio -->` donde corresponda) o directamente en `trabajo.html` usando el componente `.case`.
 
-## 2. Confirm the commercial terms
+## 2. Ofertas y precios
 
-Prices are a starting hypothesis, not a market fact:
+Ofertas publicadas (sin precio):
 
-| Engagement | Current | Notes |
+| Práctica | Oferta | Duración |
 |---|---|---|
-| AI Security Review | from €24k / 3 weeks | Highest-leverage offer; keep it premium |
-| Product Security Review | from €18k / 2–3 weeks | Entry point |
-| Technical Due Diligence | from €15k / 5–10 days | Best repeat/referral channel |
-| Fractional security architect | from €7.5k / month | Only if availability is real |
+| Seguridad | Security Sprint | 1 semana |
+| Seguridad | Security Review | 2–3 semanas |
+| Seguridad | AI Security Review | 2–3 semanas |
+| Seguridad | Security Continuo | mensual |
+| IA | AI Readiness | 1 semana |
+| IA | AI Pilot | 3–4 semanas |
+| IA | AI in Production | 6–10 semanas |
+| IA | AI Operations | mensual |
 
-Update `index.html`, `services.html`, and `security.html` together if you change them.
+Definí tus precios internos antes de la primera llamada. La web promete **precio fijo, sin facturación por hora**, y propuesta en 48 horas. Si cambiás un número, cambialo en la propuesta, no en la web.
 
-## 3. Contact path
+## 3. URLs
 
-- Contact is email-only: `hello@deauty.tech`. No form and no backend.
-- If you later add a form, connect a real endpoint first; do not publish a form that does not send.
-- Optional: add a Cal.com/Calendly link as the primary CTA.
-- Response promise on the site: one business day (CET). Keep it or change it in `contact.html`.
+Nuevas páginas canónicas:
 
-## 4. Proof that is still missing
+- `index.html`
+- `seguridad.html`
+- `ia.html`
+- `trabajo.html`
+- `nosotros.html`
+- `contacto.html`
 
-The site is honest about what it cannot show. When you have permission, add:
+Las URLs viejas (`services.html`, `security.html`, `work.html`, `about.html`, `talks.html`, `contact.html`, `practice.html`, `clients.html`, `media.html`, `research.html`, `critical.html`, `cloud.html`) ahora redirigen con `meta refresh` y `noindex`. El contenido original está en el historial de git.
 
-- 2–3 anonymized case records with sector, surface, problem, intervention, and a real outcome.
-- One public write-up or teardown that shows how you think.
+Sitemap actualizado. Si agregás páginas, actualizá `sitemap.xml`.
 
-No testimonials or named references are used on this site.
+## 4. Contacto
 
-Add them to `work.html` using the `.record` component.
+- Email-only: `hello@deauty.tech`. No hay formulario ni backend.
+- La web promete respuesta en **un día hábil (CET / ART)**. Cumplilo o cambiá la copia.
+- Si sumás Cal.com/Calendly, reemplazá el CTA “Pedir llamada” por el link de agenda.
+- No pidas credenciales ni datos de clientes en el primer mensaje.
 
-## 5. Commitments the site makes
+## 5. Compromisos que hace el sitio
 
-Confirm you can meet each one before publishing:
+Confirmá que podés cumplir cada uno antes de publicar:
 
-- Reply within one business day (CET).
-- Fixed proposal within 48 hours of the scoping call.
-- Critical findings escalated within 24 hours.
-- 30 days of remediation Q&A after delivery.
-- Retest included in the engagement.
+- Respuesta en un día hábil.
+- Propuesta fija en 48 horas después de la llamada.
+- Hallazgos críticos comunicados en 24 horas durante el trabajo.
+- Retest incluido.
+- 30 días de Q&A después de la entrega.
+- Referencias directas bajo NDA (si las ofrecés, tenelas coordinadas).
 
-If any of these is not sustainable with a full-time job, change the copy now, not after a client relies on it.
+Si alguno no es sostenible con tu agenda, cambiá la copia ahora.
 
-## 6. Legal and operational checks
+## 6. Legal y operativo
 
-- Confirm the employment contract still allows independent consulting in security (exclusivity, non-compete, IP, conflict of interest).
-- Professional liability / cyber liability insurance before the first engagement.
-- NDA template and rules of engagement ready to send.
-- A written scope template with explicit exclusions (the site promises this).
+- Confirmá que tu contrato laboral permite consultoría independiente en seguridad (exclusividad, no competencia, IP, conflicto de interés).
+- Seguro de responsabilidad profesional / cyber antes del primer engagement.
+- Plantilla de NDA y reglas de engagement listas para mandar.
+- Plantilla de alcance con exclusiones explícitas (la web promete exclusiones).
 
-## 7. URLs
+## 7. SEO y técnica
 
-New canonical pages: `index.html`, `services.html`, `work.html`, `about.html`, `talks.html`, `contact.html`, `security.html`.
+- El sitio usa un solo URL con toggle ES/EN por JavaScript. Para SEO internacional serio, en el futuro conviene separar `/es/` y `/en/` con `hreflang`. Por ahora, el contenido en inglés queda en el DOM y es indexable.
+- Agregá `og:image` cuando tengas el asset.
+- Revisá que `https://deauty.tech/seguridad.html` y `/ia.html` carguen bien en el hosting actual.
+- No hay analítica instalada. Si querés medir, sumá una liviana (Plausible, Umami) antes de outbound.
 
-Old URLs now redirect with `meta refresh` and `noindex`: `practice.html`, `clients.html`, `media.html`, `research.html`, `critical.html`, `cloud.html`. The original content is preserved in git history.
+## 8. Lo que el rediseño no resuelve
 
-## 8. Optional, high value
+El sitio no genera demanda por sí solo. El plan de 90 días sigue siendo:
 
-- Add Open Graph tags (`og:title`, `og:description`, `og:image`) so LinkedIn shares look right. A 1200×630 image is the missing asset.
-- Add a scheduling link (Cal.com/Calendly) and make it the primary CTA.
-- Publish one technical post per month on the topic you want to be hired for.
+1. Testimonio + caso + referido del cliente actual.
+2. Oferta de entrada de ~€5k (Sprint / Readiness) vendida en outbound.
+3. 20 contactos nuevos por semana a CTOs/founders que shipean IA.
+4. Una pieza técnica pública por mes (teardown, writeup, charla).
+5. Usar las charlas de Nerdearla/PyCon ES para cerrar llamadas, no solo para visibilidad.

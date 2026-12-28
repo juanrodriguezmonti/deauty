@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Deauty Labs mark</title>
+  <defs>
+    <linearGradient id="deauty-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F5BFF"/>
+      <stop offset="1" stop-color="#8B5CFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#0A1024" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="url(#deauty-grad)" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

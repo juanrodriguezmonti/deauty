@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inteligencia artificial — Deauty Labs | De básico a avanzado</title>
+  <meta name="description" content="Servicios de IA de básico a avanzado: AI Readiness, pilotos, RAG y copilotos, agentes en producción con evals, observabilidad y costos controlados." />
+  <meta name="theme-color" content="#0A1024" />
+  <meta property="og:title" content="Inteligencia artificial — Deauty Labs" />
+  <meta property="og:description" content="De un diagnóstico de una semana a agentes en producción con evals, permisos y costos bajo control." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://deauty.tech/ia.html" />
+  <link rel="icon" href="assets/deauty-mark.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body class="lang-es">
+  <div class="notice">
+    <div class="wrap notice__inner">
+      <span class="notice__dot" aria-hidden="true"></span>
+      <span data-lang="es"><strong>Nuevo:</strong> AI Readiness — una semana para saber por dónde empezar.</span>
+      <span data-lang="en"><strong>New:</strong> AI Readiness — one week to know where to start.</span>
+      <a href="#readiness"><span data-lang="es">Ver</span><span data-lang="en">See</span> →</a>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="index.html" aria-label="Deauty Labs">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F5BFF"/><stop offset="1" stop-color="#8B5CFF"/></linearGradient></defs>
+          <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#0A1024" stroke-width="6"/>
+          <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="url(#bm)" stroke-width="6"/>
+        </svg>
+        <span class="brand__name">Deauty <em>Labs</em></span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Principal">
+        <a href="seguridad.html"><span data-lang="es">Seguridad</span><span data-lang="en">Security</span></a>
+        <a href="ia.html" aria-current="page"><span data-lang="es">IA</span><span data-lang="en">AI</span></a>
+        <a href="trabajo.html"><span data-lang="es">Trabajo</span><span data-lang="en">Work</span></a>
+        <a href="nosotros.html"><span data-lang="es">Nosotros</span><span data-lang="en">About</span></a>
+        <a href="contacto.html"><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></a>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button class="lang__btn is-active" type="button" data-set-lang="es" aria-pressed="true">ES</button>
+          <button class="lang__btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--primary btn--sm nav__cta" href="contacto.html"><span data-lang="es">Pedir llamada</span><span data-lang="en">Book a call</span></a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menú"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap page-hero__grid">
+        <div>
+          <span class="eyebrow"><span data-lang="es">Inteligencia artificial</span><span data-lang="en">Artificial intelligence</span></span>
+          <h1 class="h1"><span data-lang="es">IA que llega a producción. <span class="grad">Y se queda funcionando.</span></span><span data-lang="en">AI that reaches production. <span class="grad">And keeps working.</span></span></h1>
+          <p class="lead" data-lang="es">Desde un diagnóstico de una semana hasta agentes en producción con evals, permisos, observabilidad y costos controlados. Sin demos que se caen al primer usuario real.</p>
+          <p class="lead" data-lang="en">From a one-week diagnostic to agents in production with evals, permissions, observability, and controlled costs. No demos that break with the first real user.</p>
+          <div class="page-hero__actions">
+            <a class="btn btn--primary" href="contacto.html"><span data-lang="es">Pedir una llamada de 30 min</span><span data-lang="en">Book a 30-min call</span></a>
+            <a class="btn btn--ghost" href="#escalera"><span data-lang="es">Ver niveles</span><span data-lang="en">See levels</span></a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="console" aria-hidden="true">
+            <div class="console__bar"><span class="dots"><i></i><i></i><i></i></span><span>deauty / ai_pipeline</span><span class="console__live"><i></i>live</span></div>
+            <div class="console__head"><span>Pipeline</span><span>Eval: passing</span></div>
+            <div class="console__rows">
+              <div class="c-row"><b>INPUT-01</b><span>user · files · web · api</span><i>guarded</i></div>
+              <div class="c-row"><b>RAG-02</b><span>chunks · acl · tenant</span><i>scoped</i></div>
+              <div class="c-row"><b>MODEL-03</b><span>prompt · context · policy</span><i>traced</i></div>
+              <div class="c-row"><b>TOOLS-04</b><span>perms · limits · approval</span><i>scoped</i></div>
+              <div class="c-row"><b>OUTPUT-05</b><span>pii · citations · fallback</span><i>checked</i></div>
+              <div class="c-row"><b>EVALS-06</b><span>quality · safety · cost</span><i>monitor</i></div>
+            </div>
+            <div class="console__foot"><span>Human in the loop</span><span>Costs capped</span></div>
+          </div>
+          <span class="float-chip float-chip--a">NIST AI RMF</span>
+          <span class="float-chip float-chip--b">ISO/IEC 42001</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="escalera">
+      <div class="wrap">
+        <div class="head head--split reveal">
+          <div>
+            <span class="eyebrow"><span data-lang="es">La escalera</span><span data-lang="en">The ladder</span></span>
+            <h2 class="h2"><span data-lang="es">De básico a <span class="grad">muy avanzado.</span></span><span data-lang="en">From basic to <span class="grad">very advanced.</span></span></h2>
+          </div>
+          <p class="lead" data-lang="es">Cada nivel tiene un resultado concreto. No vendemos transformación digital; vendemos algo que funciona y se puede medir.</p>
+          <p class="lead" data-lang="en">Each level has a concrete outcome. We don't sell digital transformation; we sell something that works and can be measured.</p>
+        </div>
+
+        <div class="levels reveal">
+          <article class="level" id="readiness">
+            <span class="level__num">01</span>
+            <div>
+              <span class="badge badge--blue level__tag"><span data-lang="es">Entrada</span><span data-lang="en">Entry</span></span>
+              <h3>AI Readiness</h3>
+              <p data-lang="es">Para decidir dónde invertir y qué riesgos existen antes de escribir código.</p>
+              <p data-lang="en">To decide where to invest and which risks exist before writing code.</p>
+              <ul class="level__list">
+                <li data-lang="es">Mapa de casos de uso y datos</li>
+                <li data-lang="en">Map of use cases and data</li>
+                <li data-lang="es">Riesgos, costos y requisitos</li>
+                <li data-lang="en">Risks, costs, and requirements</li>
+                <li data-lang="es">Roadmap de 90 días</li>
+                <li data-lang="en">90-day roadmap</li>
+                <li data-lang="es">Dos o tres quick wins</li>
+                <li data-lang="en">Two or three quick wins</li>
+                <li data-lang="es">Sesión de cierre con decisiones</li>
+                <li data-lang="en">Closing session with decisions</li>
+              </ul>
+            </div>
+            <aside class="level__side">
+              <small><span data-lang="es">Duración</span><span data-lang="en">Duration</span></small>
+              <strong><span data-lang="es">1 semana</span><span data-lang="en">1 week</span></strong>
+              <small style="margin-top:14px"><span data-lang="es">Resultado</span><span data-lang="en">Outcome</span></small>
+              <strong><span data-lang="es">Un plan que tu equipo puede ejecutar.</span><span data-lang="en">A plan your team can execute.</span></strong>
+              <a class="link" href="contacto.html?subject=AI%20Readiness"><span data-lang="es">Hablemos</span><span data-lang="en">Let's talk</span> →</a>
+            </aside>
+          </article>
+
+          <article class="level" id="pilot">
+            <span class="level__num">02</span>
+            <div>
+              <span class="badge badge--violet level__tag"><span data-lang="es">Validación</span><span data-lang="en">Validation</span></span>
+              <h3>AI Pilot</h3>
+              <p data-lang="es">Para probar un caso de uso real sin apostar el producto.</p>
+              <p data-lang="en">To test a real use case without betting the product.</p>
+              <ul class="level__list">
+                <li data-lang="es">Un flujo acotado: RAG, copiloto o agente</li>
+                <li data-lang="en">A focused flow: RAG, copilot, or agent</li>
+                <li data-lang="es">Integración con tus datos y stack</li>
+                <li data-lang="en">Integration with your data and stack</li>
+                <li data-lang="es">Evals iniciales y criterios de éxito</li>
+                <li data-lang="en">Initial evals and success criteria</li>
+                <li data-lang="es">Demo interna y decisión go/no-go</li>
+                <li data-lang="en">Internal demo and go/no-go decision</li>
+              </ul>
+            </div>
+            <aside class="level__side">
+              <small><span data-lang="es">Duración</span><span data-lang="en">Duration</span></small>
+              <strong><span data-lang="es">3–4 semanas</span><span data-lang="en">3–4 weeks</span></strong>
+              <small style="margin-top:14px"><span data-lang="es">Resultado</span><span data-lang="en">Outcome</span></small>
+              <strong><span data-lang="es">Evidencia para invertir o descartar.</span><span data-lang="en">Evidence to invest or stop.</span></strong>
+              <a class="link" href="contacto.html?subject=AI%20Pilot"><span data-lang="es">Hablemos</span><span data-lang="en">Let's talk</span> →</a>
+            </aside>
+          </article>
+
+          <article class="level" id="production">
+            <span class="level__num">03</span>
+            <div>
+              <span class="badge badge--teal level__tag"><span data-lang="es">Flagship</span><span data-lang="en">Flagship</span></span>
+              <h3>AI in Production</h3>
+              <p data-lang="es">Para llevar IA a usuarios reales con controles, no solo con una demo.</p>
+              <p data-lang="en">To take AI to real users with controls, not just a demo.</p>
+              <ul class="level__list">
+                <li data-lang="es">RAG multi-fuente o agentes con tools</li>
+                <li data-lang="en">Multi-source RAG or agents with tools</li>
+                <li data-lang="es">Permisos, guardrails y human-in-the-loop</li>
+                <li data-lang="en">Permissions, guardrails, and human-in-the-loop</li>
+                <li data-lang="es">Evals, observabilidad y costos</li>
+                <li data-lang="en">Evals, observability, and costs</li>
+                <li data-lang="es">Seguridad y revisión de datos</li>
+                <li data-lang="en">Security and data review</li>
+              </ul>
+            </div>
+            <aside class="level__side">
+              <small><span data-lang="es">Duración</span><span data-lang="en">Duration</span></small>
+              <strong><span data-lang="es">6–10 semanas</span><span data-lang="en">6–10 weeks</span></strong>
+              <small style="margin-top:14px"><span data-lang="es">Resultado</span><span data-lang="en">Outcome</span></small>
+              <strong><span data-lang="es">Producto en producción, medible y operable.</span><span data-lang="en">A product in production, measurable and operable.</span></strong>
+              <a class="link" href="contacto.html?subject=AI%20in%20Production"><span data-lang="es">Hablemos</span><span data-lang="en">Let's talk</span> →</a>
+            </aside>
+          </article>
+
+          <article class="level" id="operations">
+            <span class="level__num">04</span>
+            <div>
+              <span class="badge level__tag"><span data-lang="es">Continuo</span><span data-lang="en">Ongoing</span></span>
+              <h3>AI Operations</h3>
+              <p data-lang="es">Para mantener la IA funcionando cuando cambian modelos, datos y usuarios.</p>
+              <p data-lang="en">To keep AI working when models, data, and users change.</p>
+              <ul class="level__list">
+                <li data-lang="es">Evals continuas y regresiones</li>
+                <li data-lang="en">Continuous evals and regressions</li>
+                <li data-lang="es">Governance y política de uso</li>
+                <li data-lang="en">Governance and usage policy</li>
+                <li data-lang="es">Optimización de modelos y costos</li>
+                <li data-lang="en">Model and cost optimization</li>
+                <li data-lang="es">Roadmap y soporte senior</li>
+                <li data-lang="en">Roadmap and senior support</li>
+              </ul>
+            </div>
+            <aside class="level__side">
+              <small><span data-lang="es">Duración</span><span data-lang="en">Duration</span></small>
+              <strong><span data-lang="es">Mensual</span><span data-lang="en">Monthly</span></strong>
+              <small style="margin-top:14px"><span data-lang="es">Resultado</span><span data-lang="en">Outcome</span></small>
+              <strong><span data-lang="es">IA que no se degrada en silencio.</span><span data-lang="en">AI that doesn't degrade in silence.</span></strong>
+              <a class="link" href="contacto.html?subject=AI%20Operations"><span data-lang="es">Consultar</span><span data-lang="en">Ask</span> →</a>
+            </aside>
+          </article>
+        </div>
+        <p class="note" data-lang="es"><strong>No todos necesitan el nivel 04.</strong> Empezás donde estás. Si no sabés dónde estás, Readiness responde esa pregunta en una semana.</p>
+        <p class="note" data-lang="en"><strong>Not everyone needs level 04.</strong> Start where you are. If you don't know where you are, Readiness answers that in one week.</p>
+      </div>
+    </section>
+
+    <section class="section" id="casos-de-uso">
+      <div class="wrap">
+        <div class="head head--split reveal">
+          <div>
+            <span class="eyebrow"><span data-lang="es">Dónde está el valor</span><span data-lang="en">Where the value is</span></span>
+            <h2 class="h2"><span data-lang="es">Casos donde la IA <span class="grad">paga sola.</span></span><span data-lang="en">Use cases where AI <span class="grad">pays for itself.</span></span></h2>
+          </div>
+          <p class="lead" data-lang="es">No todos los casos de uso merecen una inversión. Estos son los que suelen tener retorno claro y se pueden medir.</p>
+          <p class="lead" data-lang="en">Not every use case deserves an investment. These are the ones with clear, measurable returns.</p>
+        </div>
+        <div class="usecases reveal">
+          <article class="usecase">
+            <span class="usecase__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-8 8H7l-4 3v-7a8 8 0 1118-4z"/></svg></span>
+            <h3><span data-lang="es">Soporte y atención</span><span data-lang="en">Support and service</span></h3>
+            <p data-lang="es">Respuestas con tu conocimiento y escalamiento humano cuando no alcanza.</p>
+            <p data-lang="en">Answers grounded in your knowledge, with human escalation when needed.</p>
+          </article>
+          <article class="usecase">
+            <span class="usecase__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l3-4 3 2 4-6"/></svg></span>
+            <h3><span data-lang="es">Ventas y CRM</span><span data-lang="en">Sales and CRM</span></h3>
+            <p data-lang="es">Resumen, enriquecimiento y próximos pasos sin trabajo manual.</p>
+            <p data-lang="en">Summaries, enrichment, and next steps without manual work.</p>
+          </article>
+          <article class="usecase">
+            <span class="usecase__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.6-1 1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.9V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></span>
+            <h3><span data-lang="es">Operaciones y back office</span><span data-lang="en">Operations and back office</span></h3>
+            <p data-lang="es">Clasificación, extracción y flujos repetitivos con revisión humana.</p>
+            <p data-lang="en">Classification, extraction, and repetitive flows with human review.</p>
+          </article>
+          <article class="usecase">
+            <span class="usecase__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h5v18H6a2 2 0 01-2-2V5zM20 5a2 2 0 00-2-2h-5v18h5a2 2 0 002-2V5z"/></svg></span>
+            <h3><span data-lang="es">Producto y conocimiento</span><span data-lang="en">Product and knowledge</span></h3>
+            <p data-lang="es">Búsqueda y copilotos sobre documentación, contratos y datos internos.</p>
+            <p data-lang="en">Search and copilots over docs, contracts, and internal data.</p>
+          </article>
+          <article class="usecase">
+            <span class="usecase__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+            <h3><span data-lang="es">Datos internos</span><span data-lang="en">Internal data</span></h3>
+            <p data-lang="es">Preguntar en lenguaje natural sin exportar todo a una planilla.</p>
+            <p data-lang="en">Ask in natural language without exporting everything to a spreadsheet.</p>
+          </article>
+          <article class="usecase">
+            <span class="usecase__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.3-7 9.6C8 19.3 5 15.6 5 11V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3><span data-lang="es">Compliance y riesgo</span><span data-lang="en">Compliance and risk</span></h3>
+            <p data-lang="es">Lectura y clasificación de documentos con trazabilidad y revisión.</p>
+            <p data-lang="en">Document reading and classification with traceability and review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="produccion">
+      <div class="wrap">
+        <div class="head head--split reveal">
+          <div>
+            <span class="eyebrow"><span data-lang="es">Lo que hace que no falle</span><span data-lang="en">What keeps it from failing</span></span>
+            <h2 class="h2"><span data-lang="es">La demo es fácil. <span class="grad">Producción no.</span></span><span data-lang="en">The demo is easy. <span class="grad">Production isn't.</span></span></h2>
+          </div>
+          <p class="lead" data-lang="es">Un prototipo impresiona en una reunión. Un producto de IA tiene que seguir funcionando cuando cambian los datos, los modelos y los usuarios.</p>
+          <p class="lead" data-lang="en">A prototype impresses in a meeting. An AI product has to keep working when data, models, and users change.</p>
+        </div>
+        <div class="features reveal">
+          <article class="feature"><b>01</b><h3>Evals</h3><p data-lang="es">Sets de prueba y métricas para saber si el cambio mejoró o empeoró.</p><p data-lang="en">Test sets and metrics to know whether a change made things better or worse.</p></article>
+          <article class="feature"><b>02</b><h3><span data-lang="es">Permisos</span><span data-lang="en">Permissions</span></h3><p data-lang="es">Qué puede hacer el agente, con qué credenciales y con qué límites.</p><p data-lang="en">What the agent can do, with whose credentials, and within what limits.</p></article>
+          <article class="feature"><b>03</b><h3><span data-lang="es">Observabilidad</span><span data-lang="en">Observability</span></h3><p data-lang="es">Trazas, latencia, errores y costo por interacción, no solo un dashboard lindo.</p><p data-lang="en">Traces, latency, errors, and cost per interaction — not just a pretty dashboard.</p></article>
+          <article class="feature"><b>04</b><h3><span data-lang="es">Costos</span><span data-lang="en">Costs</span></h3><p data-lang="es">Modelos, tokens, caché y presupuesto bajo control antes de la primera factura sorpresa.</p><p data-lang="en">Models, tokens, cache, and budget under control before the first surprise invoice.</p></article>
+          <article class="feature"><b>05</b><h3><span data-lang="es">Seguridad</span><span data-lang="en">Security</span></h3><p data-lang="es">Prompt injection, exfiltración, permisos de tools y aislamiento de datos.</p><p data-lang="en">Prompt injection, exfiltration, tool permissions, and data isolation.</p></article>
+          <article class="feature"><b>06</b><h3>Human-in-the-loop</h3><p data-lang="es">Dónde una persona aprueba, dónde revisa y dónde no hace falta.</p><p data-lang="en">Where a person approves, where they review, and where they don't need to.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap proof">
+        <div class="proof__copy reveal">
+          <span class="eyebrow"><span data-lang="es">Seguridad incluida</span><span data-lang="en">Security included</span></span>
+          <h2 class="h2"><span data-lang="es">IA sin seguridad es <span class="grad">deuda técnica.</span></span><span data-lang="en">AI without security is <span class="grad">technical debt.</span></span></h2>
+          <p class="lead" data-lang="es">Todo lo que construimos pasa por nuestro propio filtro de seguridad. Si tu producto ya tiene IA y todavía no fue revisado, empezamos por ahí.</p>
+          <p class="lead" data-lang="en">Everything we build goes through our own security filter. If your product already has AI and hasn't been reviewed, we start there.</p>
+          <ul class="refs">
+            <li data-lang="es">AI Security Review con prompt injection y agentes</li>
+            <li data-lang="en">AI Security Review with prompt injection and agents</li>
+            <li data-lang="es">Aislamiento entre tenants y exfiltración</li>
+            <li data-lang="en">Cross-tenant isolation and exfiltration</li>
+            <li data-lang="es">Guardrails y evals de seguridad</li>
+            <li data-lang="en">Guardrails and security evals</li>
+            <li data-lang="es">Retest incluido</li>
+            <li data-lang="en">Retest included</li>
+          </ul>
+          <a class="link" href="seguridad.html#ai-security"><span data-lang="es">Ver seguridad de IA</span><span data-lang="en">See AI security</span> →</a>
+        </div>
+        <div class="case reveal">
+          <div class="case__bar"><span>AI surface</span><span>Reviewed</span></div>
+          <div class="case__row"><span>PROMPT</span><strong><span data-lang="es">INYECCIÓN DIRECTA E INDIRECTA</span><span data-lang="en">DIRECT AND INDIRECT INJECTION</span></strong></div>
+          <div class="case__row"><span>TOOLS</span><strong><span data-lang="es">PERMISOS Y CREDENCIALES</span><span data-lang="en">PERMISSIONS AND CREDENTIALS</span></strong></div>
+          <div class="case__row"><span>RAG</span><strong><span data-lang="es">INGESTA Y ACCESO EN RETRIEVAL</span><span data-lang="en">INGESTION AND RETRIEVAL ACCESS</span></strong></div>
+          <div class="case__row"><span>TENANT</span><strong><span data-lang="es">AISLAMIENTO ENTRE CLIENTES</span><span data-lang="en">CUSTOMER ISOLATION</span></strong></div>
+          <div class="case__row"><span>EVALS</span><strong><span data-lang="es">CALIDAD, SEGURIDAD Y COSTO</span><span data-lang="en">QUALITY, SAFETY, AND COST</span></strong></div>
+          <div class="case__body">
+            <small><span data-lang="es">PRINCIPIO</span><span data-lang="en">PRINCIPLE</span></small>
+            <p data-lang="es">La seguridad no es una fase al final. Se diseña con el producto y se prueba antes de que llegue a un usuario real.</p>
+            <p data-lang="en">Security isn't a phase at the end. It's designed with the product and tested before it reaches a real user.</p>
+          </div>
+          <div class="case__foot"><span><span data-lang="es">EVIDENCIA DISPONIBLE</span><span data-lang="en">EVIDENCE AVAILABLE</span></span><span><span data-lang="es">BAJO NDA</span><span data-lang="en">UNDER NDA</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="wrap strip__inner">
+        <span class="strip__label"><span data-lang="es">Stack que usamos</span><span data-lang="en">Stack we use</span></span>
+        <div class="strip__items">
+          <span class="chip">Python · FastAPI</span>
+          <span class="chip">Next.js · TypeScript</span>
+          <span class="chip">Postgres · pgvector</span>
+          <span class="chip">LangChain</span>
+          <span class="chip">OpenAI · Anthropic</span>
+          <span class="chip">AWS</span>
+          <span class="chip">Docker · Terraform</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta reveal">
+          <div class="cta__copy">
+            <span class="eyebrow"><span data-lang="es">Empezar</span><span data-lang="en">Start</span></span>
+            <h2><span data-lang="es">¿Por dónde empezamos?</span><span data-lang="en">Where do we start?</span></h2>
+            <p data-lang="es">Si no sabés qué nivel te toca, la llamada de 30 minutos lo resuelve. Si ya sabés, vamos directo al alcance.</p>
+            <p data-lang="en">If you don't know which level you need, the 30-minute call answers it. If you do, we go straight to scope.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--light" href="contacto.html"><span data-lang="es">Pedir una llamada</span><span data-lang="en">Book a call</span></a>
+            <a class="btn btn--outline" href="mailto:hello@deauty.tech?subject=IA%20—%20llamada%20de%2030%20min">hello@deauty.tech</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Deauty Labs">
+            <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+              <defs><linearGradient id="bf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FB0FF"/><stop offset="1" stop-color="#C0A6FF"/></linearGradient></defs>
+              <path d="M27 10H13V26M13 38V54H27" fill="none" stroke="#fff" stroke-width="6"/>
+              <path d="M34 10H42L54 22V42L42 54H34" fill="none" stroke="url(#bf)" stroke-width="6"/>
+            </svg>
+            <span class="brand__name">Deauty <em>Labs</em></span>
+          </a>
+          <p data-lang="es">Seguridad e inteligencia artificial para sistemas que no pueden fallar.</p>
+          <p data-lang="en">Security and artificial intelligence for systems that can't fail.</p>
+        </div>
+        <div class="footer__col">
+          <h4><span data-lang="es">Servicios</span><span data-lang="en">Services</span></h4>
+          <a href="seguridad.html"><span data-lang="es">Seguridad</span><span data-lang="en">Security</span></a>
+          <a href="ia.html"><span data-lang="es">Inteligencia artificial</span><span data-lang="en">Artificial intelligence</span></a>
+          <a href="trabajo.html"><span data-lang="es">Trabajo</span><span data-lang="en">Work</span></a>
+        </div>
+        <div class="footer__col">
+          <h4><span data-lang="es">Empresa</span><span data-lang="en">Company</span></h4>
+          <a href="nosotros.html"><span data-lang="es">Nosotros</span><span data-lang="en">About</span></a>
+          <a href="nosotros.html#charlas"><span data-lang="es">Charlas</span><span data-lang="en">Talks</span></a>
+          <a href="contacto.html"><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></a>
+        </div>
+        <div class="footer__col">
+          <h4><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></h4>
+          <a href="mailto:hello@deauty.tech">hello@deauty.tech</a>
+          <span data-lang="es">Referencias bajo NDA</span>
+          <span data-lang="en">References under NDA</span>
+          <span data-lang="es">ES / EN · Remoto</span>
+          <span data-lang="en">ES / EN · Remote</span>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Deauty Labs</span>
+        <span><span data-lang="es">Seguridad e IA · Buenos Aires / remoto</span><span data-lang="en">Security &amp; AI · Buenos Aires / remote</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
